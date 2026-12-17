@@ -719,11 +719,7 @@ namespace MidnightPursuit.Combat
             {
                 DrawCombatOverlay();
             }
-            else if (gameManager.CurrentState ==
-                     GameState.Apprehension)
-            {
-                DrawApprehensionPlaceholder();
-            }
+            
             else if (outcomeDisplayRemaining > 0f &&
                      LastOutcome != null &&
                      gameManager.CurrentState ==
@@ -960,43 +956,7 @@ namespace MidnightPursuit.Combat
             GUILayout.EndArea();
         }
 
-        private void DrawApprehensionPlaceholder()
-        {
-            float width =
-                Mathf.Min(420f, Screen.width - 30f);
-
-            GUILayout.BeginArea(
-                new Rect(
-                    (Screen.width - width) * 0.5f,
-                    20f,
-                    width,
-                    130f
-                ),
-                GUI.skin.box
-            );
-
-            GUILayout.Label("COMBAT SUCCESSFUL");
-
-            if (LastOutcome != null)
-            {
-                GUILayout.Label(
-                    $"Successful QTEs: " +
-                    $"{LastOutcome.SuccessfulChallenges}/" +
-                    $"{LastOutcome.TotalChallenges}"
-                );
-            }
-
-            GUILayout.Label(
-                "Apprehension system pending M5.3."
-            );
-
-            if (GUILayout.Button("Testing: Restart"))
-            {
-                gameManager.RestartGame();
-            }
-
-            GUILayout.EndArea();
-        }
+      
 
         private static void DrawRectangle(
             Rect rectangle,

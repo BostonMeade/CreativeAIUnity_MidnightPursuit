@@ -634,8 +634,8 @@ namespace MidnightPursuit.Combat
             if (!Application.isPlaying ||
                 !initialised ||
                 gameManager.IsPaused ||
-                gameManager.CurrentState !=
-                    GameState.Combat)
+                gameManager.CurrentState != GameState.Combat &&
+    gameManager.CurrentState != GameState.Apprehension)
             {
                 return;
             }

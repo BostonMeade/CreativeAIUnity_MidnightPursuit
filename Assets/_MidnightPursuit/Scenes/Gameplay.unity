@@ -593,8 +593,8 @@ MonoBehaviour:
   startingDistance: 50
   minimumDistance: 0
   maximumDistance: 100
-  visibilityThreshold: 20
-  encounterThreshold: 10
+  visibilityThreshold: 40
+  encounterThreshold: 4
   successfulObstacleModifier: -3
   wrongInputModifier: 5
   missedObstacleModifier: 5
@@ -991,6 +991,8 @@ Transform:
   - {fileID: 2123255802}
   - {fileID: 816306372}
   - {fileID: 606392691}
+  - {fileID: 2103118250}
+  - {fileID: 814725754}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -1351,6 +1353,59 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &814725753
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 814725754}
+  - component: {fileID: 814725755}
+  m_Layer: 0
+  m_Name: ApprehensionController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &814725754
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 814725753}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.85667, y: -1.11504, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &814725755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 814725753}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a402e3020508cfd42829c271600e76c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Combat.ApprehensionController
+  gameManager: {fileID: 1592557851}
+  inputManager: {fileID: 213126034}
+  encounter: {fileID: 2123255803}
+  reactions: {fileID: 2103118249}
+  apprehensionDuration: 6
+  progressPerPress: 6
+  decayPerSecond: 5
+  showOverlay: 1
+  failureDisplayDuration: 1.5
 --- !u!1 &816306371
 GameObject:
   m_ObjectHideFlags: 0
@@ -3254,6 +3309,60 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &2103118248
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2103118250}
+  - component: {fileID: 2103118249}
+  m_Layer: 0
+  m_Name: ApprehensionReactionController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2103118249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2103118248}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0ad683128dec6740abc1d972529f3a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Combat.ApprehensionReactionController
+  gameManager: {fileID: 1592557851}
+  playerVisual: {fileID: 271075520}
+  criminalVisual: {fileID: 123169830}
+  approachOffset: 0.65
+  struggleAmplitude: 0.08
+  struggleFrequency: 8
+  struggleTilt: 8
+  approachDuration: 0.25
+  pressPulseOffset: 0.12
+  pressPulseDuration: 0.15
+--- !u!4 &2103118250
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2103118248}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.85667, y: -1.11504, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2123255801
 GameObject:
   m_ObjectHideFlags: 0
@@ -3313,7 +3422,7 @@ MonoBehaviour:
   combatSeparation: 2.5
   combatCentreOffset: 0
   showDebugOverlay: 0
-  debugReturnDistance: 25
+  debugReturnDistance: 40
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

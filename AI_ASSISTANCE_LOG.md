@@ -518,6 +518,40 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 5.3 – Apprehension System
+
+**Human design decisions:** Six-second apprehension duration, six percent progress per press, five percent progress decay per second and immediate Victory upon reaching full progress.
+
+**Human contributions:** Balancing parameter selection, Unity integration, scene configuration, gameplay testing and identification of insufficient criminal attack duration.
+
+**AI contributions:** Generated ApprehensionProgress, ApprehensionOutcome, ApprehensionReactionController, ApprehensionController and ApprehensionValidator scripts. Provided modifications to existing combat controllers, Unity setup instructions and an interactive manual testing checklist.
+
+**AI technical decisions:** Separated progress calculations from Unity presentation. Reused existing Space input handling with physical release protection, deadline checking and duplicate completion protection.
+
+**Additional implementation decisions:** Placeholder restraint animations, reduced struggle intensity as progress increases, press-based movement pulses, retained victory pose and temporary victory screen with statistics and restart functionality.
+
+**Temporary failure behaviour:** Returns to pursuit at 25 units.
+
+**Manual testing:** 97/97 passed.
+
+**Automated validation:** 76/76 passed.
+
+**Estimated development time:** 15–25 minutes.
+
+**Actual development time:** 16 minutes.
+
+**Bug-fixing time:** Not recorded.
+
+**Issues encountered:** No reported functional issues.
+
+**Human feedback:** The criminal attack phase feels too short. Suggested increasing the criminal visibility region from 20 to approximately 40 units.
+
+**Feedback resolution:** Identified the existing Visibility Threshold Inspector setting on PursuitDistanceController. No new code is required to experiment with the proposed value.
+
+**Deferred balancing:** Formalise the visibility threshold and update affected validators during M5.4, subject to human gameplay testing.
+
+**Status:** Complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title
