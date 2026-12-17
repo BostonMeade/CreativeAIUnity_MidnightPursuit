@@ -85,6 +85,9 @@ namespace MidnightPursuit.QTE
             private set;
         }
 
+        public Transform ActivationPrompt =>
+    promptBackground.transform;
+
         public void Initialise(
             ObstacleDefinition definition,
             QTEManager manager,

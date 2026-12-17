@@ -304,6 +304,142 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Functionally complete.
 
+## Milestone 3.3.3 – Crossing Choice and Outcomes
+
+**Human contributions:** Integrated the choice and outcome scripts, configured Unity components and completed manual and automated testing.
+
+**AI contributions:** Generated crossing choice and outcome scripts, road choice controller, automated validator, integration instructions and manual testing checklist.
+
+**Human design decisions:** Approved the combined cinematic risk/reward road-crossing mechanic.
+
+**AI technical decisions:** Separated crossing decisions and outcome calculations from cinematic positioning and environment generation. Implemented a three-second decision timer, automatic safe selection on timeout and configurable distance modifiers.
+
+**Implementation outcome:** Both safe and risky crossings function correctly. Existing cinematic positioning and environment transitions remain functional.
+
+**Issues encountered:** None.
+
+**Manual testing:** 65/65 passed.
+
+**Automated validation:** 46/46 passed.
+
+**Estimated development time:** 15–20 minutes.
+
+**Actual development time:** 14 minutes.
+
+**AI code generation time:** 1 minute, included in total.
+
+**Bug-fixing time:** 0 minutes.
+
+**Human feedback:** AI generation time should only be recorded when explicitly mentioned, as it is generally negligible.
+
+**Deferred integration:** Crossing distance modifiers will be connected to the pursuit distance system in Milestone 4.1.
+
+**Status:** Complete.
+
+
+## Milestone 4.1 – Pursuit Distance System
+
+**Human design decisions:** The criminal should only become visible when pursuit distance reaches 20 units. During close pursuit, the criminal should throw additional objects alongside normal environmental obstacles, approximately doubling the QTE frequency.
+
+**Human contributions:** Integrated scripts, configured Unity components and completed manual and automated testing.
+
+**AI contributions:** Generated the pursuit distance controller, temporary pursuit HUD, automated validator, obstacle resolution event integration and manual testing checklist.
+
+**AI technical decisions:** Introduced a central abstract pursuit distance value. Connected individual obstacle outcomes and combined road crossing outcomes through separate events to prevent duplicate penalties. Exposed visibility, encounter and escape events for subsequent systems.
+
+**Provisional balancing:** Starting distance 50, maximum distance 100, successful obstacle -3, failed or missed obstacle +5 and encounter threshold 10.
+
+**Implementation outcome:** Pursuit distance calculations, road crossing integration, threshold events, defeat conditions and restart functionality all passed testing.
+
+**Manual testing:** 57/57 passed.
+
+**Automated validation:** 40/40 passed.
+
+**Estimated development time:** 15–25 minutes.
+
+**Actual development time:** 11 minutes.
+
+**Issues encountered:** None reported.
+
+**Human feedback:** None.
+
+**Deferred implementation:** Physical criminal visibility in M4.2, additional thrown-object QTEs in M4.3, combat encounters in M5, dynamic difficulty in M6 and final pursuit interface in M8.1.
+
+**Status:** Complete.
+
+## Milestone 4.2 – Criminal Visibility and Behaviour
+
+**Human design decisions:** The criminal must only become visible when the pursuit distance reaches 20 units or below. During close pursuit, the criminal will throw additional objects alongside existing environmental obstacles.
+
+**Human contributions:** Integrated scripts, configured the criminal hierarchy and completed manual and automated testing.
+
+**AI contributions:** Generated CriminalController and CriminalVisibilityValidator scripts, distance-based positioning calculations, Unity setup instructions and manual testing checklist.
+
+**AI technical decisions:** Mapped abstract pursuit distance onto available camera space. Used smooth position interpolation and separated criminal root activity from visual visibility. Exposed attack eligibility, attack origin and visibility events for future criminal attacks.
+
+**Provisional settings:** Minimum character separation of 1.75 world units, right camera edge padding of 1 world unit and position smoothing time of 0.25 seconds.
+
+**Additional implementation decision:** Temporarily hide the criminal during road encounters to preserve the existing cinematic positioning system.
+
+**Implementation outcome:** Criminal visibility, distance-based movement, camera boundaries, road integration, pause and restart behaviour all passed testing.
+
+**Manual testing:** 48/48 passed.
+
+**Automated validation:** 42/42 passed.
+
+**Estimated development time:** 10–15 minutes.
+
+**Actual development time:** 8 minutes.
+
+**Issues encountered:** None reported.
+
+**Human feedback:** None.
+
+**Deferred implementation:** Criminal-thrown objects and doubled QTE frequency in M4.3, combat encounters in M5 and finished criminal artwork and animations in M7.
+
+
+## Milestone 4.3 – Criminal Acts and Additional QTEs
+
+**Human design decisions:** The criminal throws additional objects when visible at 20 pursuit units or below. These attacks supplement normal environmental obstacles and should approximately double the QTE frequency.
+
+**Human contributions:** Unity integration, prefab creation, scene configuration, gameplay testing, identification of a missing directional indicator and initial independent debugging.
+
+**AI contributions:** Generated CriminalAttackController, ThrownObjectQTE and CriminalAttackValidator scripts, scheduling calculations, prefab configuration instructions, interactive manual testing checklist and corrective rendering code.
+
+**AI technical decisions:** Scheduled criminal attacks between environmental obstacle activation windows. Reserved a maximum of one additional attack per valid gap. Used accumulated world movement distance to maintain timing alignment with environmental obstacles.
+
+**Additional implementation decisions:** Separated physical projectile movement from horizontal QTE prompt movement to preserve reaction time at minimum pursuit distance. Introduced a temporary preparation indicator and allowed already-thrown objects to finish travelling when the criminal leaves visibility range.
+
+**Provisional settings:** Preparation duration 0.3 seconds, minimum warning time 0.5 seconds, additional activation-window clearance 0.35 world units and throw arc height 0.8 world units.
+
+**Issue encountered:** Directional indicators on thrown objects failed to render despite correctly assigned prefab references. The automated validator did not detect this visual defect.
+
+**Human-led debugging:** 3 minutes. Initial independent attempts did not resolve the issue.
+
+**AI-assisted debugging:** 3 minutes. AI provided explicit TextMesh rendering configuration, including sorting order, depth, alignment, contrast and renderer activation.
+
+**Resolution:** Human confirmed that all directional indicators and associated gameplay functionality worked following the correction. Exact underlying rendering property not independently isolated.
+
+**Manual testing:** Initially 64/66 passed. Both outstanding tests subsequently passed, resulting in 66/66.
+
+**Automated validation:** 50/50 passed.
+
+**Bug-fix regression testing:** 10/10 passed.
+
+**QTE frequency:** Qualitative gameplay test passed. Numerical frequency measurement not recorded.
+
+**Estimated development time:** 25–35 minutes.
+
+**Actual development time:** 23 minutes.
+
+**Total bug-fixing time:** 6 minutes.
+
+**Human feedback:** It all functions again!
+
+**Deferred implementation:** Finished throwing animations, object artwork, sound effects and final difficulty balancing.
+
+**Status:** Complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

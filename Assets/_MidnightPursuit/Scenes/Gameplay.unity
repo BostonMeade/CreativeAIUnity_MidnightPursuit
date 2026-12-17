@@ -835,6 +835,67 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &542777675
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 542777676}
+  - component: {fileID: 542777677}
+  m_Layer: 0
+  m_Name: CriminalAttackController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &542777676
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 542777675}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.7262, y: -0.11647, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &542777677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 542777675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bed844ebfda4fd04281e7b98171e56b3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Pursuit.CriminalAttackController
+  criminal: {fileID: 515743445}
+  pursuit: {fileID: 360143030}
+  gameManager: {fileID: 1592557851}
+  worldMovement: {fileID: 780499272}
+  qteManager: {fileID: 737928018}
+  activationZone: {fileID: 18972117}
+  playerActions: {fileID: 1828710665}
+  environmentalObstacleParent: {fileID: 1157820703}
+  thrownObjectParent: {fileID: 1111591912}
+  thrownObjectPrefab: {fileID: 6041857624953192276, guid: e0e71c82d8b415b46962501548de661e, type: 3}
+  preparationDuration: 0.3
+  minimumWarningTime: 0.5
+  windowClearance: 0.35
+  throwArcHeight: 0.8
+  cleanupDistance: 2
+  schedulingLookAhead: 12
+  showPreparationIndicator: 1
 --- !u!1 &614454362
 GameObject:
   m_ObjectHideFlags: 0
@@ -874,6 +935,7 @@ Transform:
   - {fileID: 81089625}
   - {fileID: 2047994027}
   - {fileID: 360143029}
+  - {fileID: 542777676}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -1511,6 +1573,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 926655596}
+  - {fileID: 1111591912}
   - {fileID: 1157820703}
   - {fileID: 18972116}
   m_Father: {fileID: 0}
@@ -1549,6 +1612,37 @@ Transform:
   - {fileID: 1883223170}
   - {fileID: 310368904}
   - {fileID: 839337789}
+  m_Father: {fileID: 914604050}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1111591911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1111591912}
+  m_Layer: 0
+  m_Name: ThrownObjects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1111591912
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1111591911}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
   m_Father: {fileID: 914604050}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1157820702
