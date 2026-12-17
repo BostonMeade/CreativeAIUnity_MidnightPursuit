@@ -608,6 +608,38 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 6.2 – Flow and Momentum System
+
+**Human design decisions:** Introduced an independent Flow mechanic that rewards consecutive successful QTEs with increased movement speed. Approved a 5% speed bonus per success, capped at 50%.
+
+**Human contributions:** Original mechanic concept, approval of balancing parameters, Unity integration, scene configuration and gameplay testing.
+
+**AI contributions:** Generated FlowRules, FlowController and FlowValidator. Provided criminal attack scheduling modifications, Unity setup instructions and interactive manual testing checklist.
+
+**AI technical decisions:** Independent movement multipliers, event-driven streak tracking, smooth speed transitions, highest streak statistics and conservative criminal attack scheduling.
+
+**Additional implementation decisions:** Flow persists during road crossings and successful combat. Failed pursuit QTEs, combat encounters and apprehension attempts reset Flow without resetting exhaustion.
+
+**Manual testing:** 70/70 passed.
+
+**Automated validation:** 90/90 passed.
+
+**Estimated development time:** 10–15 minutes.
+
+**Actual development time:** 9 minutes.
+
+**Bug-fixing time:** Not recorded.
+
+**Human feedback:** None.
+
+**Outstanding functional issues:** None reported.
+
+**Technical debt:** Criminal attack scheduling uses a fixed maximum Flow multiplier of 1.5. Legacy validator maintenance remains deferred.
+
+**Future integration:** Final Flow UI, visual momentum effects and anti-button-mashing behaviour.
+
+**Status:** Complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

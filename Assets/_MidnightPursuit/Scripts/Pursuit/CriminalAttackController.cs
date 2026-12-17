@@ -339,6 +339,24 @@ namespace MidnightPursuit.Pursuit
             );
         }
 
+        private float GetConservativeSchedulingSpeed()
+        {
+            float maximumFlowMultiplier = 1.5f;
+
+            float potentialSpeed =
+                worldMovement.BaseSpeed *
+                worldMovement.SpeedMultiplier *
+                worldMovement.ExhaustionMultiplier *
+                maximumFlowMultiplier;
+
+            return Mathf.Max(
+                worldMovement.CurrentSpeed,
+                potentialSpeed
+            );
+        }
+
+
+
         private void TryReserveAttack()
         {
             CollectObstacles();
@@ -350,10 +368,10 @@ namespace MidnightPursuit.Pursuit
                 worldMovement.CurrentSpeed;
 
             float minimumLeadDistance =
-                speed *
-                (EffectivePreparationDuration +
-                 minimumWarningTime) +
-                activationZone.EarlyDistance;
+    GetConservativeSchedulingSpeed() *
+    (EffectivePreparationDuration +
+     minimumWarningTime) +
+    activationZone.EarlyDistance;
 
             for (int i = 0;
                  i < sortedObstacles.Count - 1;
@@ -507,9 +525,9 @@ namespace MidnightPursuit.Pursuit
                 activationZone.transform.position.x;
 
             float requiredLead =
-                worldMovement.CurrentSpeed *
-                minimumWarningTime +
-                activationZone.EarlyDistance;
+    GetConservativeSchedulingSpeed() *
+    minimumWarningTime +
+    activationZone.EarlyDistance;
 
             if (!CanFitAttackInGap(
                     secondX - firstX) ||
