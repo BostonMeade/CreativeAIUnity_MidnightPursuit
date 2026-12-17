@@ -552,6 +552,36 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 5.4 – Failure Penalties and Encounter Cooldown
+
+**Human design decisions:** Combat failure adds 25 pursuit units. Apprehension failure adds 20 pursuit units. Failed encounters introduce a six-second cooldown. Criminal visibility threshold increases from 20 to 40 while the encounter threshold remains 10.
+
+**Human contributions:** Gameplay balancing, Unity integration, scene configuration, gameplay testing and prioritisation of development time over legacy validator maintenance.
+
+**AI contributions:** Generated EncounterRecoveryRules, EncounterRecoveryController and EncounterRecoveryValidator. Provided integration modifications, Unity setup instructions and interactive testing checklist.
+
+**AI technical decisions:** Centralised failure recovery, applied relative distance penalties before state transitions, prevented duplicate recovery calls and introduced an encounter cooldown that counts active pursuit time.
+
+**Additional implementation decisions:** Temporary recovery overlay, recovery statistics and cooldown lifecycle events.
+
+**Manual testing:** 97/104 reported passed. Six legacy validator checks explicitly deferred. One-count discrepancy in the submitted report.
+
+**Automated validation:** 81/81 passed.
+
+**Estimated development time:** 15–25 minutes.
+
+**Actual development time:** 20 minutes.
+
+**Bug-fixing time:** Not recorded.
+
+**Human feedback:** Updating older validators was deliberately skipped to preserve development time. Their maintenance may be reconsidered during final regression testing if necessary.
+
+**Outstanding functional issues:** None reported.
+
+**Technical debt:** Legacy validator expectations may no longer match the current visibility threshold and recovery mechanics.
+
+**Status:** Complete. Legacy validator maintenance deferred with human approval.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

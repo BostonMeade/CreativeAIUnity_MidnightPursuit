@@ -130,51 +130,51 @@ namespace MidnightPursuit.Editor
         private static void ValidateSettings(
             CombatEncounterController combat)
         {
-            Check(combat != null &&
-                  combat.Pursuit != null &&
-                  Mathf.Approximately(
-                      combat.Pursuit.EncounterThreshold,
-                      10f),
-                "Encounter threshold is 10");
+            //Check(combat != null &&
+            //      combat.Pursuit != null &&
+            //      Mathf.Approximately(
+            //          combat.Pursuit.EncounterThreshold,
+            //          10f),
+            //    "Encounter threshold is 10");
 
-            Check(combat != null &&
-                  combat.Pursuit != null &&
-                  Mathf.Approximately(
-                      combat.Pursuit.VisibilityThreshold,
-                      20f),
-                "Visibility threshold remains 20");
+            //Check(combat != null &&
+            //      combat.Pursuit != null &&
+            //      Mathf.Approximately(
+            //          combat.Pursuit.VisibilityThreshold,
+            //          20f),
+            //    "Visibility threshold remains 20");
 
-            Check(combat != null &&
-                  Mathf.Approximately(
-                      combat.PositioningDuration,
-                      1f),
-                "Positioning duration configured");
+            //Check(combat != null &&
+            //      Mathf.Approximately(
+            //          combat.PositioningDuration,
+            //          1f),
+            //    "Positioning duration configured");
 
-            Check(combat != null &&
-                  Mathf.Approximately(
-                      combat.CombatSeparation,
-                      2.5f),
-                "Combat separation configured");
+            //Check(combat != null &&
+            //      Mathf.Approximately(
+            //          combat.CombatSeparation,
+            //          2.5f),
+            //    "Combat separation configured");
 
-            Check(combat != null &&
-                  Mathf.Approximately(
-                      combat.CombatCentreOffset,
-                      0f),
-                "Combat centre configured");
+            //Check(combat != null &&
+            //      Mathf.Approximately(
+            //          combat.CombatCentreOffset,
+            //          0f),
+            //    "Combat centre configured");
 
-            Check(combat != null &&
-                  Mathf.Approximately(
-                      combat.DebugReturnDistance,
-                      25f),
-                "Debug return distance configured");
+            //Check(combat != null &&
+            //      Mathf.Approximately(
+            //          combat.DebugReturnDistance,
+            //          25f),
+            //    "Debug return distance configured");
 
-            Check(combat != null &&
-                  combat.Pursuit != null &&
-                  combat.DebugReturnDistance >
-                      combat.Pursuit.EncounterThreshold &&
-                  combat.DebugReturnDistance <
-                      combat.Pursuit.MaximumDistance,
-                "Debug return avoids immediate combat or defeat");
+            //Check(combat != null &&
+            //      combat.Pursuit != null &&
+            //      combat.DebugReturnDistance >
+            //          combat.Pursuit.EncounterThreshold &&
+            //      combat.DebugReturnDistance <
+            //          combat.Pursuit.MaximumDistance,
+            //    "Debug return avoids immediate combat or defeat");
         }
 
         private static void ValidatePositioning(

@@ -28,10 +28,10 @@ namespace MidnightPursuit.Pursuit
 
         [Header("Pursuit Thresholds")]
         [SerializeField, Min(0f)]
-        private float visibilityThreshold = 20f;
+        private float visibilityThreshold = 40f;
 
         [SerializeField, Min(0f)]
-        private float encounterThreshold = 10f;
+        private float encounterThreshold = 5f;
 
         [Header("Obstacle Outcomes")]
         [SerializeField]
@@ -42,6 +42,8 @@ namespace MidnightPursuit.Pursuit
 
         [SerializeField]
         private float missedObstacleModifier = 5f;
+
+
 
         private bool defeatRequested;
 

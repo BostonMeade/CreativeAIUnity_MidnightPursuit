@@ -32,6 +32,11 @@ namespace MidnightPursuit.Combat
         [SerializeField, Min(0f)]
         private float decayPerSecond = 5f;
 
+        [SerializeField]
+        private EncounterRecoveryController recoveryController;
+        public EncounterRecoveryController RecoveryController =>
+    recoveryController;
+
         [Header("Presentation")]
         [SerializeField]
         private bool showOverlay = true;
@@ -157,17 +162,21 @@ namespace MidnightPursuit.Combat
             initialised = true;
         }
 
+
         private bool HasValidReferences()
         {
             return gameManager != null &&
                    inputManager != null &&
                    encounter != null &&
                    reactions != null &&
+                   recoveryController != null &&
                    encounter.GameManager == gameManager &&
                    reactions.GameManager == gameManager &&
+                   recoveryController.GameManager == gameManager &&
                    reactions.PlayerVisual != null &&
                    reactions.CriminalVisual != null;
         }
+
 
         private void Update()
         {
@@ -408,6 +417,7 @@ namespace MidnightPursuit.Combat
                     );
                 }
             }
+
             else
             {
                 reactions.ResetPose();
@@ -415,20 +425,16 @@ namespace MidnightPursuit.Combat
                 failureDisplayRemaining =
                     failureDisplayDuration;
 
-                // Temporary recovery until M5.4.
-                encounter.DebugReturnToPursuit();
-
-                if (gameManager.CurrentState !=
-                    GameState.Running)
+                if (!recoveryController
+                        .RecoverFromApprehensionFailure())
                 {
                     Debug.LogError(
-                        "[Apprehension] Return to " +
-                        "pursuit failed. Check the " +
-                        "encounter recovery state guard.",
+                        "[Apprehension] Failure recovery unsuccessful.",
                         this
                     );
                 }
             }
+
 
             OnAttemptCompleted?.Invoke(outcome);
         }

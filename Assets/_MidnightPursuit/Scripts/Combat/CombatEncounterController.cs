@@ -60,8 +60,13 @@ namespace MidnightPursuit.Combat
         [SerializeField]
         private bool showDebugOverlay = true;
 
+        //[SerializeField]
+        //private float debugReturnDistance = 25f;
+
         [SerializeField]
-        private float debugReturnDistance = 25f;
+        private EncounterRecoveryController recoveryController;
+        public EncounterRecoveryController RecoveryController =>
+    recoveryController;
 
         private Vector3 originalPlayerPosition;
         private Vector3 originalCriminalPosition;
@@ -156,9 +161,6 @@ namespace MidnightPursuit.Combat
         public float CombatCentreOffset =>
             combatCentreOffset;
 
-        public float DebugReturnDistance =>
-            debugReturnDistance;
-
         public event Action OnEncounterStarted;
         public event Action OnCombatReady;
         public event Action OnEncounterEnded;
@@ -231,7 +233,7 @@ namespace MidnightPursuit.Combat
                    gameplayCamera.orthographic &&
                    criminal.Player == player &&
                    criminal.CriminalVisual ==
-                       criminalVisual;
+                       criminalVisual && recoveryController != null;
         }
 
         private void LateUpdate()
@@ -269,17 +271,21 @@ namespace MidnightPursuit.Combat
             }
         }
 
+
         public bool IsEligibleForEncounter()
         {
             return initialised &&
                    gameManager != null &&
                    pursuit != null &&
+                   recoveryController != null &&
+                   recoveryController.CanBeginEncounter &&
                    !gameManager.IsPaused &&
                    !gameManager.IsGameOver &&
                    gameManager.CurrentState ==
                        GameState.Running &&
                    pursuit.IsCriminalWithinEncounterRange;
         }
+
 
         private void UpdateEncounterEligibility()
         {
@@ -628,38 +634,33 @@ namespace MidnightPursuit.Combat
             );
         }
 
+
         [ContextMenu("Testing/Return To Pursuit")]
         public void DebugReturnToPursuit()
         {
             if (!Application.isPlaying ||
                 !initialised ||
-                gameManager.IsPaused ||
-                gameManager.CurrentState != GameState.Combat &&
-    gameManager.CurrentState != GameState.Apprehension)
+                gameManager == null ||
+                recoveryController == null ||
+                gameManager.IsPaused)
             {
                 return;
             }
 
-            // Temporary test behaviour.
-            // Real combat failure penalties arrive in M5.4.
-            float returnDistance = Mathf.Clamp(
-                Mathf.Max(
-                    debugReturnDistance,
-                    pursuit.EncounterThreshold + 1f
-                ),
-                pursuit.MinimumDistance,
-                pursuit.MaximumDistance
-            );
+            switch (gameManager.CurrentState)
+            {
+                case GameState.Combat:
+                    recoveryController
+                        .RecoverFromCombatFailure();
+                    break;
 
-            pursuit.SetDistance(
-                returnDistance,
-                "Debug combat return"
-            );
-
-            gameManager.TryChangeState(
-                GameState.Running
-            );
+                case GameState.Apprehension:
+                    recoveryController
+                        .RecoverFromApprehensionFailure();
+                    break;
+            }
         }
+
 
         [ContextMenu("Testing/Complete Positioning")]
         private void DebugCompletePositioning()

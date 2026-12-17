@@ -48,6 +48,11 @@ namespace MidnightPursuit.Combat
         [SerializeField, Min(0f)]
         private float outcomeDisplayDuration = 1.5f;
 
+        [SerializeField]
+        private EncounterRecoveryController recoveryController;
+        public EncounterRecoveryController RecoveryController =>
+    recoveryController;
+
         private QTEDirection[] sequence;
 
         private QTEResult[] results;
@@ -207,7 +212,7 @@ namespace MidnightPursuit.Combat
                    reactions != null &&
                    encounter.GameManager == gameManager &&
                    encounter.QTEManager == qteManager &&
-                   reactions.GameManager == gameManager;
+                   reactions.GameManager == gameManager && recoveryController != null;
         }
 
         public bool HasValidTiming()
@@ -630,9 +635,13 @@ namespace MidnightPursuit.Combat
             }
             else
             {
-                // Temporary M5.2 failure behaviour.
-                // Replace with the real penalty in M5.4.
-                encounter.DebugReturnToPursuit();
+                if (!recoveryController.RecoverFromCombatFailure())
+                {
+                    Debug.LogError(
+                        "[CombatQTE] Failure recovery unsuccessful.",
+                        this
+                    );
+                }
             }
 
             OnSequenceCompleted?.Invoke(outcome);
