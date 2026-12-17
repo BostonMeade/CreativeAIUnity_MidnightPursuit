@@ -34,17 +34,64 @@ Investigate how generative AI can assist the development of a small video game w
 
 ## Milestone 0.2 – Project Organisation
 
-**Human contributions:** Pending implementation.
+**Human contributions:** Implemented the project folder structure, scene configuration, input actions, hierarchy organisation and project settings. Completed manual testing and executed automated validation.
 
-**AI contributions:** Proposed folder structure, scene organisation, input configuration, coding conventions and validation checklist.
+**AI contributions:** Provided implementation instructions, PowerShell folder creation commands, architectural recommendations, coding conventions, automated validation script and manual testing checklist.
 
-**Issues encountered:** Pending testing.
+**Issues encountered:** None reported.
 
-**Testing results:** Pending.
+**Manual testing results:** 24/24 passed.
 
-**Status:** In progress.
+**Automated validation:** 39/39 passed.
 
+**Estimated development time:** 15–20 minutes.
+
+**Actual development time:** 25 minutes.
+
+**Status:** Complete.
+
+## Milestone 1.1 – Player and Camera
+
+**Human contributions:** Configured the gameplay camera, player and criminal placeholders, sorting layers and environment. Adjusted the ground position to achieve the intended visual presentation.
+
+**AI contributions:** Provided scene configuration instructions, proposed world coordinates, character hierarchy, automated validation and manual testing checklist.
+
+**Human design decisions:** Adjusted the ground position to Y = -4.5 based on visual testing.
+
+**Issues encountered:** The original ground placement did not produce the intended visual result. The human developer corrected this during implementation.
+
+**Manual testing results:** 22/22 passed.
+
+**Automated validation:** 34/34 passed, as reported.
+
+**Estimated development time:** 15–20 minutes.
+
+**Actual development time:** 10 minutes.
+
+**Status:** Complete.
 ---
+
+## Milestone 1.2 – World Movement
+
+**Human contributions:** Integrated runtime scripts, configured movement components, created placeholder scrolling scenery and completed gameplay testing.
+
+**AI contributions:** Generated WorldMovementController, WorldScroller and LoopingScenery scripts. Provided architectural recommendations, implementation instructions, automated validation and manual testing checklist.
+
+**Human design decisions:** Retained the corrected ground placement established during Milestone 1.1.
+
+**AI technical decisions:** Centralised world movement, frame-rate-independent scrolling, reusable movement components, scenery recycling and configurable parallax multipliers.
+
+**Issues encountered:** None reported.
+
+**Manual testing results:** 25/25 passed.
+
+**Automated validation:** 70/70 passed.
+
+**Estimated development time:** 15–20 minutes.
+
+**Actual development time:** 17 minutes.
+
+**Status:** Complete.
 
 ## Future Milestone Entry Template
 
