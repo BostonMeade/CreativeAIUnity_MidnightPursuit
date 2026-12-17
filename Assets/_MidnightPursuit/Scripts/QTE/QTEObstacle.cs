@@ -2,12 +2,16 @@
 using UnityEngine;
 using MidnightPursuit.Core;
 using MidnightPursuit.Environment;
+using MidnightPursuit.Player;
 
 namespace MidnightPursuit.QTE
 {
     [RequireComponent(typeof(WorldScroller))]
     public class QTEObstacle : MonoBehaviour
     {
+        private GameManager gameManager;
+        private PlayerActionController playerActions;
+
         [Header("Visual References")]
         [SerializeField]
         private SpriteRenderer obstacleRenderer;
@@ -41,7 +45,6 @@ namespace MidnightPursuit.QTE
 
         private QTEManager qteManager;
         private QTEActivationZone activationZone;
-        private GameManager gameManager;
 
         private QTEChallenge ownedChallenge;
 
@@ -72,13 +75,17 @@ namespace MidnightPursuit.QTE
         public bool IsResolved => resolved;
 
         public void Initialise(
-            QTEDirection direction,
-            QTEManager manager,
-            QTEActivationZone zone,
-            WorldMovementController movement,
-            GameManager game)
+    QTEDirection direction,
+    QTEManager manager,
+    QTEActivationZone zone,
+    WorldMovementController movement,
+    GameManager game,
+    PlayerActionController actions = null)
         {
+            gameManager = game;
+            playerActions = actions;
             RequiredDirection = direction;
+            ConfigureObstacleVisual(direction);
 
             qteManager = manager;
             activationZone = zone;
@@ -190,6 +197,68 @@ namespace MidnightPursuit.QTE
             }
         }
 
+
+        private void ConfigureObstacleVisual(
+            QTEDirection direction)
+        {
+            if (obstacleRenderer == null)
+                return;
+
+            Transform visual = obstacleRenderer.transform;
+
+            switch (direction)
+            {
+                case QTEDirection.Up:
+                    visual.localPosition =
+                        new Vector3(0f, 0.4f, 0f);
+
+                    visual.localScale =
+                        new Vector3(1.2f, 0.8f, 1f);
+
+                    obstacleRenderer.color =
+                        new Color(0.47f, 0.51f, 0.58f);
+
+                    break;
+
+                case QTEDirection.Down:
+                    visual.localPosition =
+                        new Vector3(0f, 1.8f, 0f);
+
+                    visual.localScale =
+                        new Vector3(1.8f, 0.5f, 1f);
+
+                    obstacleRenderer.color =
+                        new Color(0.56f, 0.48f, 0.36f);
+
+                    break;
+
+                case QTEDirection.Left:
+                    visual.localPosition =
+                        new Vector3(0f, 0.75f, 0f);
+
+                    visual.localScale =
+                        new Vector3(0.7f, 1.5f, 1f);
+
+                    obstacleRenderer.color =
+                        new Color(0.40f, 0.55f, 0.60f);
+
+                    break;
+
+                case QTEDirection.Right:
+                    visual.localPosition =
+                        new Vector3(0f, 0.75f, 0f);
+
+                    visual.localScale =
+                        new Vector3(0.7f, 1.5f, 1f);
+
+                    obstacleRenderer.color =
+                        new Color(0.60f, 0.45f, 0.48f);
+
+                    break;
+            }
+        }
+
+
         private void HandleResolution(
             QTEChallenge challenge,
             QTEResult result)
@@ -208,6 +277,14 @@ namespace MidnightPursuit.QTE
 
             resolved = true;
             Result = result;
+
+            if (playerActions != null)
+            {
+                playerActions.HandleQTEResult(
+                    RequiredDirection,
+                    result
+                );
+            }
 
             switch (result)
             {

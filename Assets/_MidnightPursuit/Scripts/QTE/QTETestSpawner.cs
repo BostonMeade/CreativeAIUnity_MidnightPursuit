@@ -2,6 +2,7 @@
 using UnityEngine;
 using MidnightPursuit.Core;
 using MidnightPursuit.Environment;
+using MidnightPursuit.Player;
 
 namespace MidnightPursuit.QTE
 {
@@ -40,6 +41,11 @@ namespace MidnightPursuit.QTE
         [SerializeField]
         private bool randomDirections = false;
 
+        [SerializeField]
+        private PlayerActionController playerActions;
+
+        public PlayerActionController PlayerActions =>
+            playerActions;
         private float nextSpawnDistance;
         private int directionIndex;
 
@@ -105,7 +111,7 @@ namespace MidnightPursuit.QTE
                    gameManager != null &&
                    !gameManager.IsPaused &&
                    gameManager.CurrentState ==
-                       GameState.Running &&
+                       GameState.Running && playerActions != null &&
                    worldMovement.CurrentSpeed > 0f;
         }
 
@@ -139,12 +145,13 @@ namespace MidnightPursuit.QTE
             );
 
             obstacle.Initialise(
-                direction,
-                qteManager,
-                activationZone,
-                worldMovement,
-                gameManager
-            );
+    direction,
+    qteManager,
+    activationZone,
+    worldMovement,
+    gameManager,
+    playerActions
+);
         }
 
         [ContextMenu("Testing/Spawn Next Obstacle")]

@@ -165,7 +165,16 @@ Investigate how generative AI can assist the development of a small video game w
 
 ### Major milestone checkpoint
 
-Milestone 1 – Gameplay Foundation has been completed in 34 minutes against an original allocation of 60 minutes. All reported manual tests and automated validation checks passed.
+## Milestone 3.1 – Alleyway Generation
+**Issues encountered:** Human gameplay testing identified incorrect vertical placement of placeholder obstacles. Video evidence was provided and reviewed by AI, confirming floating obstacles, inconsistent visual alignment and some prompt overlap.
+
+**Proposed resolution:** Defer obstacle alignment corrections until Milestone 3.2 and remaining visual refinements until Milestone 7.
+
+**Impact:** Visual issue. No gameplay-blocking defect identified in the supplied recording.
+
+**Development time:** 13 minutes.
+
+**Evidence:** 20261217-1405-54.5567793.mp4
 
 ## Future Milestone Entry Template
 

@@ -314,6 +314,7 @@ MonoBehaviour:
   spawnSpacing: 9
   autoSpawn: 1
   randomDirections: 0
+  playerActions: {fileID: 1828710665}
 --- !u!1 &213126032
 GameObject:
   m_ObjectHideFlags: 0
@@ -2283,6 +2284,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1828710664}
+  - component: {fileID: 1828710665}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -2306,6 +2308,29 @@ Transform:
   - {fileID: 271075520}
   m_Father: {fileID: 668632331}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1828710665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1828710663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 551bcca66210d5540b7516a21d7ec192, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Player.PlayerActionController
+  playerVisual: {fileID: 271075520}
+  gameManager: {fileID: 1592557851}
+  worldMovement: {fileID: 780499272}
+  actionDistance: 4.5
+  stumbleDistance: 3
+  jumpHeight: 1.6
+  duckHeightMultiplier: 0.45
+  dodgeDistance: 0.65
+  dodgeTilt: 15
+  stumbleOffset: 0.4
+  stumbleTilt: 25
 --- !u!1 &1852355772
 GameObject:
   m_ObjectHideFlags: 0
