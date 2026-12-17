@@ -199,6 +199,33 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Actual development time:** 15 minutes.
 
+## Milestone 3.2 – Obstacle Behaviours
+
+**Human contributions:** Created and configured obstacle definition assets, integrated script modifications, configured generator references, verified existing character alignment and performed gameplay testing.
+
+**AI contributions:** Generated ObstacleDefinition and ObstacleBehaviourValidator scripts. Provided modifications to QTEObstacle and AlleywayGenerator, obstacle configuration values, ground alignment instructions and manual testing checklist.
+
+**Human design decisions:** Retained the existing Player, Criminal and QTEActivationPoint heights because they were already correctly aligned.
+
+**AI technical decisions:** Introduced ScriptableObject-based obstacle definitions, configurable dimensions and elevation, optional sprite references, configurable prompt placement and randomised definition selection. Retained a single reusable obstacle prefab.
+
+**Rejected AI suggestion:** Changing the Player, Criminal and QTEActivationPoint heights was unnecessary. The human developer identified this and retained the correct existing values.
+
+**Corrective work:** Resolved previously reported floating obstacles, overhead obstacle alignment and default directional prompt overlap.
+
+**New issues encountered:** None.
+
+**Manual testing results:** 49/49 passed.
+
+**Automated validation:** 64/64 passed.
+
+**Regression testing:** Milestone 3.1 remains passing at 41/41.
+
+**Estimated development time:** 25–30 minutes.
+
+**Actual development time:** 20 minutes.
+
+**Status:** Complete.
 
 ## Future Milestone Entry Template
 

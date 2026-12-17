@@ -101,6 +101,19 @@ namespace MidnightPursuit.Environment
         public int RecycledSectionCount =>
             recycledSectionCount;
 
+        private bool roadApproaching;
+
+        public bool IsRoadApproaching =>
+            roadApproaching;
+
+        public bool HasGeneratedSections =>
+            sections.Count > 0;
+
+        public float RightmostEdge =>
+            sections.Count > 0
+                ? sections[sections.Count - 1].RightEdge
+                : initialCentreX;
+
         private void Start()
         {
             if (!HasValidReferences())
@@ -209,8 +222,80 @@ namespace MidnightPursuit.Environment
                     Vector3.left * movement;
             }
 
-            RecycleSections();
+            if (!roadApproaching)
+            {
+                RecycleSections();
+            }
         }
+
+
+        public bool BeginRoadApproach()
+        {
+            if (roadApproaching ||
+                !HasGeneratedSections)
+            {
+                return false;
+            }
+
+            roadApproaching = true;
+
+            Debug.Log(
+                "[AlleywayGenerator] Road approach started."
+            );
+
+            return true;
+        }
+
+        public void CancelRoadApproach()
+        {
+            roadApproaching = false;
+        }
+
+        public void PrepareNextAlleyway()
+        {
+            if (qteManager != null)
+            {
+                qteManager.CancelActiveQTE();
+            }
+
+            foreach (AlleywaySection section in sections)
+            {
+                if (section != null)
+                {
+                    section.gameObject.SetActive(false);
+                    Destroy(section.gameObject);
+                }
+            }
+
+            sections.Clear();
+
+            if (obstacleParent != null)
+            {
+                QTEObstacle[] obstacles =
+                    obstacleParent
+                        .GetComponentsInChildren<QTEObstacle>(
+                            true
+                        );
+
+                foreach (QTEObstacle obstacle in obstacles)
+                {
+                    if (obstacle == null)
+                        continue;
+
+                    obstacle.gameObject.SetActive(false);
+                    Destroy(obstacle.gameObject);
+                }
+            }
+
+            roadApproaching = false;
+
+            GenerateInitialSections();
+
+            Debug.Log(
+                "[AlleywayGenerator] Next alleyway prepared."
+            );
+        }
+
 
         private void RecycleSections()
         {

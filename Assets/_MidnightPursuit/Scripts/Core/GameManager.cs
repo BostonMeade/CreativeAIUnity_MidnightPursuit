@@ -123,6 +123,7 @@ namespace MidnightPursuit.Core
             return true;
         }
 
+
         private void ApplyMovementState()
         {
             if (worldMovement == null)
@@ -130,14 +131,18 @@ namespace MidnightPursuit.Core
 
             bool shouldMove =
                 !isPaused &&
-                (currentState == GameState.Running ||
-                 currentState == GameState.RoadCrossing);
+                currentState == GameState.Running;
 
             if (shouldMove)
+            {
                 worldMovement.ResumeMovement();
+            }
             else
+            {
                 worldMovement.PauseMovement();
+            }
         }
+
 
         public void SetPaused(bool paused)
         {
