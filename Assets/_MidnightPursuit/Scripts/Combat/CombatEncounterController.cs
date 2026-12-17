@@ -629,7 +629,7 @@ namespace MidnightPursuit.Combat
         }
 
         [ContextMenu("Testing/Return To Pursuit")]
-        private void DebugReturnToPursuit()
+        public void DebugReturnToPursuit()
         {
             if (!Application.isPlaying ||
                 !initialised ||

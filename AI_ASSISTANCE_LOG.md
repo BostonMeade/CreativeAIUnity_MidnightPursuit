@@ -478,6 +478,46 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 5.2 – Combat QTE System
+
+**Human design decisions:** Combat consists of a ten-second semi-random directional QTE sequence. Successful combat leads into apprehension. Ten challenges and a seven-success threshold were approved for the initial implementation.
+
+**Human contributions:** Unity integration, scene configuration, gameplay testing and identification of inconsistent directional prompt presentation.
+
+**AI contributions:** Generated CombatSequenceGenerator, CombatOutcome, CombatReactionController, CombatQTEController and CombatQTEValidator scripts. Provided modifications to CombatEncounterController, Unity setup instructions and interactive manual testing checklist.
+
+**AI technical decisions:** Reused the existing QTEManager and InputManager. Implemented shuffled-bag directional generation, fixed-duration challenge slots, challenge ownership tracking, duplicate-result protection and frame-skip handling.
+
+**Additional implementation decisions:** Used visual-child transformations for placeholder combat reactions. Preserved character root positions. Implemented a temporary IMGUI combat interface with directional words to avoid potential glyph rendering issues.
+
+**Combat settings:** Ten-second duration, ten challenges, seven required successes, one-second challenge intervals, 0.3-second early and late tolerances and a maximum of two consecutive identical directions.
+
+**Provisional reaction settings:** 0.25-second reaction duration, 0.45-unit attack offset, 0.3-unit recoil offset and 12-degree tilt.
+
+**Temporary failure behaviour:** Failed combat reuses the M5.1 debug return mechanism and restores pursuit distance to 25.
+
+**Temporary success behaviour:** Successful combat enters Apprehension and displays a placeholder interface until M5.3 is implemented.
+
+**Manual testing:** 83/83 passed.
+
+**Automated validation:** 67/67 passed.
+
+**Estimated development time:** 25–35 minutes.
+
+**Actual development time:** 11 minutes.
+
+**Bug-fixing time:** Not recorded.
+
+**Issues encountered:** No outstanding functional issues. Human identified a visual inconsistency between directional arrows during pursuit and directional words during combat.
+
+**Human feedback:** When we do the UI. We should make the combat screen also use arrows. It was jarring going from arrows to words.
+
+**Feedback resolution:** Mandatory directional arrow consistency added to M8.1. AI proposed shared arrow sprite assets to avoid font-related rendering problems.
+
+**Deferred implementation:** Apprehension gameplay, final combat failure penalties, encounter cooldown, dynamic combat difficulty, finished combat animations, audio and final UI.
+
+**Status:** Complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

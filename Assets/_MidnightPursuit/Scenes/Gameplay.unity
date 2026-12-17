@@ -896,6 +896,58 @@ MonoBehaviour:
   cleanupDistance: 2
   schedulingLookAhead: 12
   showPreparationIndicator: 1
+--- !u!1 &606392690
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 606392691}
+  - component: {fileID: 606392692}
+  m_Layer: 0
+  m_Name: CombatReactionController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &606392691
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606392690}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.85667, y: -1.11504, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &606392692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606392690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fa619ed76ee224a90557f5a13092f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Combat.CombatReactionController
+  gameManager: {fileID: 1592557851}
+  playerVisual: {fileID: 271075520}
+  criminalVisual: {fileID: 123169830}
+  reactionDuration: 0.25
+  attackOffset: 0.45
+  recoilOffset: 0.3
+  reactionTilt: 12
+  hitColour: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &614454362
 GameObject:
   m_ObjectHideFlags: 0
@@ -937,6 +989,8 @@ Transform:
   - {fileID: 360143029}
   - {fileID: 542777676}
   - {fileID: 2123255802}
+  - {fileID: 816306372}
+  - {fileID: 606392691}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -1297,6 +1351,62 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &816306371
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 816306372}
+  - component: {fileID: 816306373}
+  m_Layer: 0
+  m_Name: CombatQTEController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &816306372
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816306371}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.85667, y: -1.11504, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &816306373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816306371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60c114514c46f454c92f84fc319b0a1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Combat.CombatQTEController
+  gameManager: {fileID: 1592557851}
+  encounter: {fileID: 2123255803}
+  qteManager: {fileID: 737928018}
+  reactions: {fileID: 606392692}
+  combatDuration: 10
+  challengeCount: 10
+  requiredSuccesses: 7
+  maximumConsecutiveDirections: 2
+  earlyTolerance: 0.3
+  lateTolerance: 0.3
+  showCombatOverlay: 1
+  outcomeDisplayDuration: 1.5
 --- !u!1 &816968657
 GameObject:
   m_ObjectHideFlags: 0
@@ -3202,7 +3312,7 @@ MonoBehaviour:
   positioningDuration: 1
   combatSeparation: 2.5
   combatCentreOffset: 0
-  showDebugOverlay: 1
+  showDebugOverlay: 0
   debugReturnDistance: 25
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
