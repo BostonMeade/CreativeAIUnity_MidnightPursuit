@@ -52,6 +52,21 @@ namespace MidnightPursuit.QTE
 
         private QTEResult lastResult = QTEResult.Pending;
 
+        private Func<float> challengeProgress;
+
+        public bool IsWithinActiveWindow =>
+            HasActiveChallenge &&
+            ActiveChallenge.IsWithinWindow(
+                GetChallengeProgress()
+            );
+
+        private float GetChallengeProgress()
+        {
+            return challengeProgress != null
+                ? challengeProgress.Invoke()
+                : Time.time;
+        }
+
         private bool CanProcessQTE()
         {
             if (gameManager == null ||
@@ -107,7 +122,7 @@ namespace MidnightPursuit.QTE
 
             if (HasActiveChallenge)
             {
-                ActiveChallenge.Tick(Time.time);
+                ActiveChallenge.Tick(GetChallengeProgress());
             }
         }
 
@@ -123,6 +138,49 @@ namespace MidnightPursuit.QTE
             );
         }
 
+
+        public bool StartPositionQTE(
+            QTEDirection direction,
+            Transform prompt,
+            Transform activationPoint,
+            float earlyDistance,
+            float lateDistance)
+        {
+            if (!isActiveAndEnabled ||
+                !CanProcessQTE() ||
+                HasActiveChallenge ||
+                prompt == null ||
+                activationPoint == null)
+            {
+                return false;
+            }
+
+            challengeProgress = () =>
+                activationPoint.position.x -
+                prompt.position.x;
+
+            ActiveChallenge = new QTEChallenge(
+                direction,
+                0f,
+                earlyDistance,
+                lateDistance
+            );
+
+            ActiveChallenge.OnResolved +=
+                HandleResolution;
+
+            lastResult = QTEResult.Pending;
+
+            Debug.Log(
+                $"[QTE] Position challenge started: {direction}"
+            );
+
+            OnQTEStarted?.Invoke(ActiveChallenge);
+
+            return true;
+        }
+
+
         public bool StartQTE(
             QTEDirection direction,
             float leadTime,
@@ -134,7 +192,7 @@ namespace MidnightPursuit.QTE
             {
                 return false;
             }
-
+            challengeProgress = null;
             ActiveChallenge = new QTEChallenge(
                 direction,
                 Time.time + Mathf.Max(0f, leadTime),
@@ -166,9 +224,9 @@ namespace MidnightPursuit.QTE
             }
 
             ActiveChallenge.SubmitInput(
-                direction,
-                Time.time
-            );
+    direction,
+    GetChallengeProgress()
+);
         }
 
         private void HandleResolution(
@@ -178,7 +236,10 @@ namespace MidnightPursuit.QTE
             challenge.OnResolved -= HandleResolution;
 
             if (ActiveChallenge == challenge)
+            {
                 ActiveChallenge = null;
+                challengeProgress = null;
+            }
 
             lastResult = result;
 
@@ -274,22 +335,23 @@ namespace MidnightPursuit.QTE
             if (HasActiveChallenge)
             {
                 float remaining =
-                    ActiveChallenge.TargetTime -
-                    Time.time;
+    ActiveChallenge.TargetTime -
+    GetChallengeProgress();
 
                 GUILayout.Label(
                     $"Direction: " +
                     $"{ActiveChallenge.RequiredDirection}"
                 );
 
+                string unit = challengeProgress == null
+    ? "s"
+    : " units";
+
                 GUILayout.Label(
-                    $"Time to target: {remaining:F2}s"
+                    $"Distance/time to target: {remaining:F2}{unit}"
                 );
 
-                bool valid =
-                    ActiveChallenge.IsWithinWindow(
-                        Time.time
-                    );
+                bool valid = IsWithinActiveWindow;
 
                 Color previousColor = GUI.color;
 

@@ -141,6 +141,28 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 2.2 – QTE Presentation
+
+**Human contributions:** Integrated position-based QTE functionality, created activation line and window visuals, constructed the reusable obstacle prefab, configured scene references and performed gameplay testing.
+
+**AI contributions:** Provided QTEManager modifications, runtime presentation scripts, temporary obstacle spawner, automated validator, conceptual gameplay demonstration and manual testing checklist.
+
+**Human design decisions:** Retained the fixed activation line and moving directional prompts. Approved progression to the next milestone despite the outstanding automated validation issue.
+
+**AI technical decisions:** Fixed spatial timing boundaries, distance-based obstacle spawning, obstacle-linked prompts, visual feedback and automatic cleanup.
+
+**Issues encountered:** Automated validation could not locate the obstacle prefab. The suspected cause is a mismatch between the actual prefab name and the hardcoded asset path in the AI-generated validator. Gameplay functions as intended. The exact cause remains unconfirmed.
+
+**Manual testing results:** 47/48 passed. All practical gameplay tests passed.
+
+**Automated validation:** Failed. Exact automated pass count not recorded.
+
+**Estimated development time:** 25–30 minutes.
+
+**Actual development time:** 29 minutes.
+
+**Status:** Functionally complete with an outstanding validation issue accepted for deferred resolution.
+
 ### Major milestone checkpoint
 
 Milestone 1 – Gameplay Foundation has been completed in 34 minutes against an original allocation of 60 minutes. All reported manual tests and automated validation checks passed.
