@@ -299,7 +299,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 143139158}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a54f2b08b41b28e4a954284feeedd2a2, type: 3}
   m_Name: 
@@ -452,6 +452,37 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &310368903
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 310368904}
+  m_Layer: 0
+  m_Name: AlleywaySections
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &310368904
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 310368903}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 926655596}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &396306649
 GameObject:
   m_ObjectHideFlags: 0
@@ -591,7 +622,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &541389169
 Transform:
   m_ObjectHideFlags: 0
@@ -700,6 +731,7 @@ Transform:
   - {fileID: 213126033}
   - {fileID: 737928017}
   - {fileID: 143139159}
+  - {fileID: 1426690177}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -1342,6 +1374,7 @@ Transform:
   - {fileID: 541389169}
   - {fileID: 1632502105}
   - {fileID: 1883223170}
+  - {fileID: 310368904}
   m_Father: {fileID: 914604050}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1157820702
@@ -1621,6 +1654,63 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1426690176
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1426690177}
+  - component: {fileID: 1426690178}
+  m_Layer: 0
+  m_Name: AlleywayGenerator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1426690177
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1426690176}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1426690178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1426690176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2674a8b06ada454487ef1db5f2bf63f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Environment.AlleywayGenerator
+  sectionPrefab: {fileID: 7116355704277626560, guid: afb5cc4328d9b404ca75a78e989f1d02, type: 3}
+  sectionParent: {fileID: 310368904}
+  obstaclePrefab: {fileID: 3841791130526863696, guid: d6241f53161e1e74fa629abef1715931, type: 3}
+  obstacleParent: {fileID: 1157820703}
+  qteManager: {fileID: 737928018}
+  activationZone: {fileID: 18972117}
+  playerActions: {fileID: 1828710665}
+  worldMovement: {fileID: 780499272}
+  gameManager: {fileID: 1592557851}
+  sectionCount: 3
+  initialCentreX: 0
+  recycleBoundary: -12
+  randomDirections: 1
 --- !u!1 &1592557849
 GameObject:
   m_ObjectHideFlags: 0
@@ -2454,7 +2544,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1883223170
 Transform:
   m_ObjectHideFlags: 0

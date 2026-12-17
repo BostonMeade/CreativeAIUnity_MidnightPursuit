@@ -165,7 +165,8 @@ Investigate how generative AI can assist the development of a small video game w
 
 ### Major milestone checkpoint
 
-## Milestone 3.1 – Alleyway Generation
+## Milestone 2.3
+
 **Issues encountered:** Human gameplay testing identified incorrect vertical placement of placeholder obstacles. Video evidence was provided and reviewed by AI, confirming floating obstacles, inconsistent visual alignment and some prompt overlap.
 
 **Proposed resolution:** Defer obstacle alignment corrections until Milestone 3.2 and remaining visual refinements until Milestone 7.
@@ -175,6 +176,29 @@ Investigate how generative AI can assist the development of a small video game w
 **Development time:** 13 minutes.
 
 **Evidence:** 20261217-1405-54.5567793.mp4
+
+## Milestone 3.1 – Alleyway Generation
+
+**Human contributions:** Created the modular environment prefab, configured obstacle spawn points, integrated generation scripts, assigned scene references and completed gameplay testing.
+
+**AI contributions:** Generated AlleywaySection, AlleywayGenerator and AlleywayGenerationValidator scripts. Provided implementation instructions, conceptual demonstrations and manual testing checklist.
+
+**Human design decisions:** Approved continued development and deferred correction of placeholder obstacle heights.
+
+**AI technical decisions:** Introduced three reusable 18-unit environment sections, centralised section movement, off-screen recycling, randomised directional obstacles and consistent nine-unit obstacle spacing.
+
+**Validation improvement:** Used configured prefab references instead of hardcoded asset filenames. All automated validation checks passed.
+
+**Issues encountered:** None reported.
+
+**Manual testing results:** 41/41 passed.
+
+**Automated validation:** 41/41 passed.
+
+**Estimated development time:** 25–30 minutes.
+
+**Actual development time:** 15 minutes.
+
 
 ## Future Milestone Entry Template
 
