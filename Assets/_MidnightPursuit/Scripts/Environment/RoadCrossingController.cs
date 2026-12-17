@@ -47,6 +47,12 @@ namespace MidnightPursuit.Environment
         [SerializeField]
         private bool showDebugOverlay = true;
 
+        [SerializeField]
+        private RoadCinematicController cinematicController;
+
+        public RoadCinematicController CinematicController =>
+            cinematicController;
+
         private RoadSection activeRoad;
 
         private float runningTime;
@@ -132,7 +138,7 @@ namespace MidnightPursuit.Environment
                    worldMovement != null &&
                    gameManager != null &&
                    qteManager != null &&
-                   player != null;
+                   player != null && cinematicController != null;
         }
 
         private void Update()
@@ -162,7 +168,24 @@ namespace MidnightPursuit.Environment
                 case RoadCrossingPhase.Choosing:
                     UpdatePlaceholderCrossing();
                     break;
+                case RoadCrossingPhase.RiskyCrossing:
+                    if (gameManager.CurrentState !=
+                        GameState.RoadCrossing)
+                    {
+                        AbortEncounter();
+                    }
+                    break;
             }
+        }
+        public void CompleteCinematicCrossing()
+        {
+            if (CurrentPhase !=
+                RoadCrossingPhase.RiskyCrossing)
+            {
+                return;
+            }
+
+            CompleteCrossing();
         }
 
         private void UpdateScheduling()
@@ -251,6 +274,7 @@ namespace MidnightPursuit.Environment
             }
         }
 
+
         private void BeginEncounter()
         {
             if (!gameManager.TryChangeState(
@@ -259,7 +283,6 @@ namespace MidnightPursuit.Environment
                 return;
             }
 
-            // Correct any small frame-based overshoot.
             float correction =
                 player.position.x -
                 activeRoad.CrossingPoint.position.x;
@@ -269,17 +292,24 @@ namespace MidnightPursuit.Environment
 
             qteManager.CancelActiveQTE();
 
-            encounterTimer =
-                placeholderCrossingDuration;
-
-            SetPhase(RoadCrossingPhase.Choosing);
+            SetPhase(RoadCrossingPhase.RiskyCrossing);
 
             Debug.Log(
-                "[RoadCrossing] Encounter started."
+                "[RoadCrossing] Cinematic encounter started."
             );
 
             OnCrossingStarted?.Invoke();
+
+            if (!cinematicController.BeginSequence(activeRoad))
+            {
+                Debug.LogError(
+                    "[RoadCrossing] Unable to start cinematic sequence."
+                );
+
+                CompleteCrossing();
+            }
         }
+
 
         private void UpdatePlaceholderCrossing()
         {
@@ -361,6 +391,10 @@ namespace MidnightPursuit.Environment
             {
                 return;
             }
+            if (cinematicController != null)
+            {
+                cinematicController.CancelSequence();
+            }
 
             RemoveActiveRoad();
 
@@ -404,18 +438,30 @@ namespace MidnightPursuit.Environment
             TryStartRoadApproach();
         }
 
+
         [ContextMenu("Testing/Complete Crossing")]
         private void DebugCompleteCrossing()
         {
             if (!Application.isPlaying ||
-                CurrentPhase !=
-                    RoadCrossingPhase.Choosing)
+                gameManager.IsPaused)
             {
                 return;
             }
 
-            CompleteCrossing();
+            if (CurrentPhase ==
+                RoadCrossingPhase.RiskyCrossing)
+            {
+                cinematicController.ForceCompleteSequence();
+                return;
+            }
+
+            if (CurrentPhase ==
+                RoadCrossingPhase.Choosing)
+            {
+                CompleteCrossing();
+            }
         }
+
 
         private void OnGUI()
         {

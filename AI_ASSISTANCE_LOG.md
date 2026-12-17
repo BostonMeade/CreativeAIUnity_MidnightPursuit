@@ -227,6 +227,83 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Design Revision – Road Crossing Mechanics
+
+**Human feedback:** The original road-crossing mechanic was considered insufficiently distinctive because a single bonnet slide QTE would essentially behave like a reskinned alleyway obstacle.
+
+**Human contribution:** Identified a gameplay variety issue before implementation and requested further development of the road-crossing concept.
+
+**AI contribution:** Proposed three alternative road mechanics: multi-stage traffic crossings, cinematic QTE sequences, and traffic timing with risk/reward decisions.
+
+**Human design decision:** Selected the combined cinematic QTE and risk/reward crossing mechanic.
+
+**Revised design:** Road encounters offer a choice between a guaranteed safe crossing with a pursuit distance penalty and a risky three-stage cinematic QTE sequence with performance-based rewards and penalties.
+
+**Scope adjustment:** Expanded Milestone 3.3 into three independently testable sub-milestones covering road generation, cinematic QTEs, and crossing choices and outcomes.
+
+**Estimated additional development time:** 20–25 minutes.
+
+**Status:** Design direction approved. Implementation pending.
+
+## Milestone 3.3.1 – Road Generation and Transitions
+
+**Human contributions:** Created the road environment prefab, configured scene references, integrated runtime scripts and performed gameplay testing.
+
+**AI contributions:** Generated RoadSection, RoadCrossingPhase, RoadCrossingController and RoadGenerationValidator scripts. Provided modifications to AlleywayGenerator and GameManager, Unity configuration instructions and manual testing checklist.
+
+**Human design decisions:** Approved the combined cinematic QTE and risk/reward road-crossing mechanic.
+
+**AI technical decisions:** Inserted road sections after existing alleyway sections, suspended alleyway recycling during road approaches, used running-time-based encounter scheduling, suspended normal world movement during road encounters and introduced internal crossing phases.
+
+**Temporary implementation:** Four-second automatic road encounter followed by preparation of fresh alleyway sections.
+
+**Issues encountered:** CS1061 compilation error caused by the missing CancelRoadApproach method in AlleywayGenerator. AI identified the missing method and provided corrective instructions. Human developer implemented the correction successfully.
+
+**Human gameplay feedback:** Identified that players could exploit the current QTE system by repeatedly pressing the correct directional key until the activation window opens.
+
+**Human-proposed improvement:** Directional inputs outside a valid QTE window should trigger a stumble and a short input cooldown. Ordinary stumbles should not receive this additional cooldown.
+
+**Planned corrective work:** Implement anti-button-mashing restrictions alongside the future perfect-timing system.
+
+**Manual testing results:** 47/47 passed.
+
+**Automated validation:** 41/41 passed.
+
+**Estimated development time:** 15–20 minutes.
+
+**Actual development time:** 30 minutes.
+
+**Status:** Complete.
+
+## Milestone 3.3.2 – Cinematic Road QTEs
+
+**Human contributions:** Integrated scripts, configured Unity components, tested cinematic encounters, identified spatial alignment issues and implemented the corrective iteration.
+
+**AI contributions:** Generated cinematic QTE architecture, timed input interface, procedural character poses, camera tracking, validation scripts and subsequent anchor-based positioning scripts.
+
+**Human feedback:** The original cinematic sequence functioned mechanically, but the detective crossed the vehicle before all three QTEs had occurred. Sprite animations alone would not resolve the underlying positioning problem.
+
+**AI implementation flaw:** Character movement was based on overall sequence progress rather than individual QTE stages and vehicle-relative positions.
+
+**Corrective action:** Introduced vehicle-relative cinematic anchors, stage-controlled movement, synchronisation with QTE resolution, camera boundaries and temporary hiding of the normal activation zone.
+
+**Corrective outcome:** Human developer confirmed that the revised implementation functions well.
+
+**Original manual testing:** 58/58 passed, with additional visual issues identified through gameplay observation.
+
+**Corrective regression testing:** 14/14 passed.
+
+**Automated validation:** Results not formally submitted.
+
+**Actual development time:** 50 minutes.
+- Implementation and testing: 25 minutes (inferred remainder).
+- Bug fixing: 15 minutes.
+- AI code generation: 10 minutes.
+
+**Deferred work:** Finished sprite animations, vehicle artwork, cinematic effects, anti-button-mashing restrictions and perfect-timing bonuses.
+
+**Status:** Functionally complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

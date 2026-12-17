@@ -169,6 +169,67 @@ MonoBehaviour:
   lateDistance: 1.2
   activationLine: {fileID: 396306650}
   windowVisual: {fileID: 790149095}
+--- !u!1 &81089624
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 81089625}
+  - component: {fileID: 81089626}
+  m_Layer: 0
+  m_Name: RoadCinematicController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &81089625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 81089624}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.22349, y: -1.19418, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &81089626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 81089624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4c1ebdbec2c3f34a9af090280922f33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Environment.RoadCinematicController
+  roadController: {fileID: 1172948711}
+  gameManager: {fileID: 1592557851}
+  qteManager: {fileID: 737928018}
+  playerActions: {fileID: 1828710665}
+  player: {fileID: 1828710664}
+  playerVisual: {fileID: 271075520}
+  gameplayCamera: {fileID: 647373961}
+  activationZone: {fileID: 18972117}
+  stageDuration: 2
+  qteLeadTime: 0.75
+  earlyTolerance: 0.25
+  lateTolerance: 0.25
+  dodgeHeight: 0.25
+  slideHeight: 1.5
+  landingHeight: 0.5
+  trafficTravelDistance: 2
+  showCinematicOverlay: 1
 --- !u!1 &123169829
 GameObject:
   m_ObjectHideFlags: 0
@@ -733,6 +794,7 @@ Transform:
   - {fileID: 143139159}
   - {fileID: 1426690177}
   - {fileID: 1172948710}
+  - {fileID: 81089625}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -1498,6 +1560,7 @@ MonoBehaviour:
   maximumRoadInterval: 35
   placeholderCrossingDuration: 4
   showDebugOverlay: 1
+  cinematicController: {fileID: 81089626}
 --- !u!1 &1208506452
 GameObject:
   m_ObjectHideFlags: 0
