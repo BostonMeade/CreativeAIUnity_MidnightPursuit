@@ -582,6 +582,32 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete. Legacy validator maintenance deferred with human approval.
 
+## Milestone 6.1 – Simulated Criminal Exhaustion
+
+**Human contributions:** Unity integration, gameplay testing, independent gameplay balancing and identification of difficulties integrating the CriminalAttackController code patches.
+
+**AI contributions:** Generated exhaustion rules, exhaustion controller, automated validator, movement multiplier architecture and dynamic QTE modifiers. Repackaged the complete CriminalAttackController following human feedback.
+
+**Human design decisions:** Increased starting pursuit distance from 50 to 60, increased incorrect input penalty from +5 to +10 and reduced combat encounter threshold from 10 to 5.
+
+**AI technical decisions:** Linear exhaustion interpolation, independent Flow and exhaustion multipliers, captured attack preparation duration and active-pursuit-only exhaustion timing.
+
+**Manual testing:** 89/89 passed.
+
+**Automated validation:** 92/92 passed, as reported. Subsequent balancing changes may invalidate hard-coded validator expectations.
+
+**Estimated development time:** 15–25 minutes.
+
+**Actual development time:** 28 minutes.
+
+**Bug-fixing time:** 2 minutes.
+
+**Outstanding functional issues:** None reported.
+
+**Technical debt:** Legacy validator maintenance remains deferred.
+
+**Status:** Complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

@@ -43,7 +43,29 @@ namespace MidnightPursuit.Pursuit
         [SerializeField]
         private float missedObstacleModifier = 5f;
 
+        private bool useDynamicObstacleModifiers;
 
+        private float dynamicSuccessModifier;
+        private float dynamicWrongInputModifier;
+        private float dynamicMissedModifier;
+
+        public float EffectiveSuccessfulObstacleModifier =>
+    useDynamicObstacleModifiers
+        ? dynamicSuccessModifier
+        : successfulObstacleModifier;
+
+        public float EffectiveWrongInputModifier =>
+            useDynamicObstacleModifiers
+                ? dynamicWrongInputModifier
+                : wrongInputModifier;
+
+        public float EffectiveMissedObstacleModifier =>
+            useDynamicObstacleModifiers
+                ? dynamicMissedModifier
+                : missedObstacleModifier;
+
+        public bool HasDynamicObstacleModifiers =>
+            useDynamicObstacleModifiers;
 
         private bool defeatRequested;
 
@@ -137,6 +159,37 @@ namespace MidnightPursuit.Pursuit
             defeatRequested = false;
         }
 
+        public void SetDynamicObstacleModifiers(
+    float success,
+    float wrongInput,
+    float missed)
+        {
+            if (float.IsNaN(success) ||
+                float.IsNaN(wrongInput) ||
+                float.IsNaN(missed) ||
+                float.IsInfinity(success) ||
+                float.IsInfinity(wrongInput) ||
+                float.IsInfinity(missed))
+            {
+                return;
+            }
+
+            dynamicSuccessModifier =
+                Mathf.Min(0f, success);
+
+            dynamicWrongInputModifier =
+                Mathf.Max(0f, wrongInput);
+
+            dynamicMissedModifier =
+                Mathf.Max(0f, missed);
+
+            useDynamicObstacleModifiers = true;
+        }
+
+        public void ClearDynamicObstacleModifiers()
+        {
+            useDynamicObstacleModifiers = false;
+        }
         private void OnEnable()
         {
             QTEObstacle.OnObstacleResolved +=
@@ -169,24 +222,26 @@ namespace MidnightPursuit.Pursuit
             }
         }
 
+
         public float CalculateObstacleModifier(
             QTEResult result)
         {
             switch (result)
             {
                 case QTEResult.Success:
-                    return successfulObstacleModifier;
+                    return EffectiveSuccessfulObstacleModifier;
 
                 case QTEResult.WrongInput:
-                    return wrongInputModifier;
+                    return EffectiveWrongInputModifier;
 
                 case QTEResult.Missed:
-                    return missedObstacleModifier;
+                    return EffectiveMissedObstacleModifier;
 
                 default:
                     return 0f;
             }
         }
+
 
         private void HandleObstacleResolved(
             QTEObstacle obstacle,

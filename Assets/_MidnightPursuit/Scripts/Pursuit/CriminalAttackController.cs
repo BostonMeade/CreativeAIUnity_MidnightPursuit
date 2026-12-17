@@ -157,6 +157,40 @@ namespace MidnightPursuit.Pursuit
             private set;
         }
 
+        private bool useDynamicPreparationDuration;
+
+        private float dynamicPreparationDuration;
+
+        private float reservedPreparationDuration;
+
+        public float EffectivePreparationDuration =>
+            useDynamicPreparationDuration
+                ? dynamicPreparationDuration
+                : preparationDuration;
+
+        public float ReservedPreparationDuration =>
+            reservedPreparationDuration;
+
+        public void SetDynamicPreparationDuration(
+            float duration)
+        {
+            if (float.IsNaN(duration) ||
+                float.IsInfinity(duration))
+            {
+                return;
+            }
+
+            dynamicPreparationDuration =
+                Mathf.Max(0.01f, duration);
+
+            useDynamicPreparationDuration = true;
+        }
+
+        public void ClearDynamicPreparationDuration()
+        {
+            useDynamicPreparationDuration = false;
+        }
+
         public event Action<ThrownObjectQTE>
             OnAttackThrown;
 
@@ -317,7 +351,7 @@ namespace MidnightPursuit.Pursuit
 
             float minimumLeadDistance =
                 speed *
-                (preparationDuration +
+                (EffectivePreparationDuration +
                  minimumWarningTime) +
                 activationZone.EarlyDistance;
 
@@ -384,8 +418,12 @@ namespace MidnightPursuit.Pursuit
                 reservedTargetDistance =
                     targetDistance;
 
+                // Capture the current duration for this reservation.
+                reservedPreparationDuration =
+                    EffectivePreparationDuration;
+
                 preparationRemaining =
-                    preparationDuration;
+                    reservedPreparationDuration;
 
                 preparing = true;
 
@@ -580,6 +618,7 @@ namespace MidnightPursuit.Pursuit
         {
             preparing = false;
             preparationRemaining = 0f;
+            reservedPreparationDuration = 0f;
 
             reservedFirst = null;
             reservedSecond = null;

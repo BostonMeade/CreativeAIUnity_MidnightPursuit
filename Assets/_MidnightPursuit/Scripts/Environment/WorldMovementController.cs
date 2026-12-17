@@ -18,12 +18,28 @@ namespace MidnightPursuit.Environment
         public float BaseSpeed => baseSpeed;
         public float SpeedMultiplier => speedMultiplier;
 
+        private float exhaustionMultiplier = 1f;
+        private float flowMultiplier = 1f;
+
+        public float ExhaustionMultiplier =>
+    exhaustionMultiplier;
+
+        public float FlowMultiplier =>
+            flowMultiplier;
+
+        public float EffectiveSpeedMultiplier =>
+            speedMultiplier *
+            exhaustionMultiplier *
+            flowMultiplier;
+
         public bool IsMoving { get; private set; }
 
         public float DistanceTravelled { get; private set; }
 
         public float CurrentSpeed =>
-            IsMoving ? baseSpeed * speedMultiplier : 0f;
+     IsMoving
+         ? baseSpeed * EffectiveSpeedMultiplier
+         : 0f;
 
         private void Awake()
         {
@@ -34,6 +50,30 @@ namespace MidnightPursuit.Environment
         private void Update()
         {
             DistanceTravelled += CurrentSpeed * Time.deltaTime;
+        }
+
+        public void SetExhaustionMultiplier(float multiplier)
+        {
+            if (float.IsNaN(multiplier) ||
+                float.IsInfinity(multiplier))
+            {
+                return;
+            }
+
+            exhaustionMultiplier =
+                Mathf.Max(0f, multiplier);
+        }
+
+        public void SetFlowMultiplier(float multiplier)
+        {
+            if (float.IsNaN(multiplier) ||
+                float.IsInfinity(multiplier))
+            {
+                return;
+            }
+
+            flowMultiplier =
+                Mathf.Max(0f, multiplier);
         }
 
         public void PauseMovement()
