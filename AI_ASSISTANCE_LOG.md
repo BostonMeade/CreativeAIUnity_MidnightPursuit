@@ -440,6 +440,44 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 5.1 – Combat Encounters
+
+**Human design decisions:** Automatic combat encounters begin when the pursuit distance reaches 10 units or below. The criminal turns to confront the detective. Normal pursuit mechanics are suspended during combat.
+
+**Human contributions:** Unity integration, scene configuration, gameplay testing, identification and independent correction of an incorrect Inspector reference assignment.
+
+**AI contributions:** Generated CombatEncounterPhase, CombatEncounterController and CombatEncounterValidator scripts. Provided modifications to CriminalController, Unity configuration instructions and interactive manual testing checklist.
+
+**AI technical decisions:** Implemented a separate encounter phase system within the existing Combat game state. Deferred combat initiation until the active QTE resolves. Used smooth character positioning and transferred criminal positioning authority from the pursuit controller to the combat controller.
+
+**Additional implementation decisions:** Preserved character ground heights, centred combat around the existing camera, hid normal activation-zone visuals and cancelled unresolved future criminal attacks without penalties.
+
+**Provisional settings:** One-second positioning duration, 2.5-unit combat separation and camera-centred combat positioning.
+
+**Temporary testing mechanism:** Return to Pursuit command restores the running state and sets pursuit distance to 25. This is not the final combat failure penalty.
+
+**Issue encountered:** Incorrect Inspector reference assignment during human integration.
+
+**Resolution:** Human independently corrected the assignment. No AI-assisted debugging or corrective code generation was required.
+
+**Manual testing:** 67/67 passed.
+
+**Automated validation:** 55/55 passed.
+
+**Estimated development time:** 15–25 minutes.
+
+**Actual development time:** 12 minutes.
+
+**Human-led bug-fixing time:** 1 minute.
+
+**AI-assisted bug-fixing time:** 0 minutes.
+
+**Human feedback:** I assigned the wrong thing. Fixed it tho.
+
+**Deferred implementation:** Combat QTE sequence in M5.2, apprehension in M5.3, failure penalties and cooldown in M5.4, finished combat artwork and animations in M7.
+
+**Status:** Complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

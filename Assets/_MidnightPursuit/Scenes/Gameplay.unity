@@ -936,6 +936,7 @@ Transform:
   - {fileID: 2047994027}
   - {fileID: 360143029}
   - {fileID: 542777676}
+  - {fileID: 2123255802}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -3143,6 +3144,66 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &2123255801
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2123255802}
+  - component: {fileID: 2123255803}
+  m_Layer: 0
+  m_Name: CombatEncounterController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2123255802
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2123255801}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.85667, y: -1.11504, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2123255803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2123255801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 000382a053d599f44a871b9a4a46f4ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Combat.CombatEncounterController
+  gameManager: {fileID: 1592557851}
+  pursuit: {fileID: 360143030}
+  criminal: {fileID: 515743445}
+  criminalAttacks: {fileID: 542777677}
+  qteManager: {fileID: 737928018}
+  activationZone: {fileID: 18972117}
+  playerActions: {fileID: 1828710665}
+  player: {fileID: 1828710664}
+  playerVisual: {fileID: 271075520}
+  criminalVisual: {fileID: 123169830}
+  gameplayCamera: {fileID: 647373961}
+  positioningDuration: 1
+  combatSeparation: 2.5
+  combatCentreOffset: 0
+  showDebugOverlay: 1
+  debugReturnDistance: 25
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

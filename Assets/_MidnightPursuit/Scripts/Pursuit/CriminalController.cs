@@ -193,6 +193,33 @@ namespace MidnightPursuit.Pursuit
                    gameplayCamera.orthographic;
         }
 
+
+        public void SnapToPursuitPosition()
+        {
+            if (!initialised ||
+                pursuit == null ||
+                gameManager == null ||
+                gameManager.CurrentState != GameState.Running)
+            {
+                return;
+            }
+
+            horizontalVelocity = 0f;
+
+            TargetPositionX =
+                CalculateTargetPositionX(
+                    pursuit.CurrentDistance
+                );
+
+            transform.position = new Vector3(
+                TargetPositionX,
+                originalHeight,
+                originalDepth
+            );
+
+            RefreshVisibility();
+        }
+
         private void LateUpdate()
         {
             if (!initialised ||
@@ -205,6 +232,14 @@ namespace MidnightPursuit.Pursuit
 
             if (!IsVisible)
                 return;
+
+            // Combat and apprehension controllers own
+            // character positioning during their states.
+            if (gameManager.CurrentState != GameState.Running)
+            {
+                horizontalVelocity = 0f;
+                return;
+            }
 
             TargetPositionX =
                 CalculateTargetPositionX(
@@ -234,16 +269,28 @@ namespace MidnightPursuit.Pursuit
             transform.position = position;
         }
 
+
+
         private bool ShouldBeVisible()
         {
-            return initialised &&
-                   pursuit != null &&
-                   gameManager != null &&
-                   !gameManager.IsGameOver &&
-                   gameManager.CurrentState ==
-                       GameState.Running &&
+            if (!initialised ||
+                pursuit == null ||
+                gameManager == null ||
+                gameManager.IsGameOver)
+            {
+                return false;
+            }
+
+            if (gameManager.CurrentState == GameState.Combat ||
+                gameManager.CurrentState == GameState.Apprehension)
+            {
+                return true;
+            }
+
+            return gameManager.CurrentState == GameState.Running &&
                    pursuit.IsCriminalWithinVisibilityRange;
         }
+
 
         private void RefreshVisibility()
         {
