@@ -310,7 +310,7 @@ MonoBehaviour:
   activationZone: {fileID: 18972117}
   worldMovement: {fileID: 780499272}
   gameManager: {fileID: 1592557851}
-  spawnPosition: {x: 9, y: -2.5, z: 0}
+  spawnPosition: {x: 9, y: -3.5, z: 0}
   spawnSpacing: 9
   autoSpawn: 1
   randomDirections: 0
@@ -1700,6 +1700,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Environment.AlleywayGenerator
   sectionPrefab: {fileID: 7116355704277626560, guid: afb5cc4328d9b404ca75a78e989f1d02, type: 3}
   sectionParent: {fileID: 310368904}
+  obstacleDefinitions:
+  - {fileID: 11400000, guid: 8be57492959150c45bacc4b49b54963f, type: 2}
+  - {fileID: 11400000, guid: 16c2ff3a9d1b2c646bac655421662874, type: 2}
+  - {fileID: 11400000, guid: 8dc11dcbf85737d4397c8bfe4c276c1b, type: 2}
+  - {fileID: 11400000, guid: 90c03c3cdf269604e9ea369101d942e6, type: 2}
   obstaclePrefab: {fileID: 3841791130526863696, guid: d6241f53161e1e74fa629abef1715931, type: 3}
   obstacleParent: {fileID: 1157820703}
   qteManager: {fileID: 737928018}

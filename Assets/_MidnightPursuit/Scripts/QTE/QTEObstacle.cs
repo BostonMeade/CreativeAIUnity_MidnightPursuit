@@ -74,6 +74,123 @@ namespace MidnightPursuit.QTE
 
         public bool IsResolved => resolved;
 
+        public ObstacleDefinition Definition
+        {
+            get;
+            private set;
+        }
+
+        public void Initialise(
+            ObstacleDefinition definition,
+            QTEManager manager,
+            QTEActivationZone zone,
+            WorldMovementController movement,
+            GameManager game,
+            PlayerActionController actions = null)
+        {
+            if (definition == null)
+            {
+                Debug.LogError(
+                    "[QTEObstacle] Missing obstacle definition.",
+                    this
+                );
+
+                Destroy(gameObject);
+                return;
+            }
+
+            Initialise(
+                definition.RequiredDirection,
+                manager,
+                zone,
+                movement,
+                game,
+                actions
+            );
+
+            Definition = definition;
+
+            ApplyObstacleDefinition(definition);
+
+            gameObject.name =
+                $"Obstacle_{definition.DisplayName}";
+        }
+
+        private void ApplyObstacleDefinition(
+            ObstacleDefinition definition)
+        {
+            if (obstacleRenderer != null)
+            {
+                if (definition.ObstacleSprite != null)
+                {
+                    obstacleRenderer.sprite =
+                        definition.ObstacleSprite;
+                }
+
+                obstacleRenderer.color =
+                    definition.ObstacleColour;
+
+                Transform visual =
+                    obstacleRenderer.transform;
+
+                Vector3 scale = visual.localScale;
+
+                Sprite sprite = obstacleRenderer.sprite;
+
+                float spriteWidth = sprite != null
+                    ? Mathf.Max(0.01f, sprite.bounds.size.x)
+                    : 1f;
+
+                float spriteHeight = sprite != null
+                    ? Mathf.Max(0.01f, sprite.bounds.size.y)
+                    : 1f;
+
+                scale.x =
+                    definition.Dimensions.x / spriteWidth;
+
+                scale.y =
+                    definition.Dimensions.y / spriteHeight;
+
+                visual.localScale = scale;
+
+                Vector3 position = new Vector3(
+                    0f,
+                    definition.CentreHeight,
+                    0f
+                );
+
+                // Account for sprites with non-centred pivots.
+                if (sprite != null)
+                {
+                    position.x -=
+                        sprite.bounds.center.x * scale.x;
+
+                    position.y -=
+                        sprite.bounds.center.y * scale.y;
+                }
+
+                visual.localPosition = position;
+            }
+
+            if (promptBackground != null)
+            {
+                Transform prompt =
+                    promptBackground.transform.parent;
+
+                if (prompt != null && prompt != transform)
+                {
+                    Vector3 position = prompt.localPosition;
+
+                    position.x = 0f;
+                    position.y = definition.PromptHeight;
+
+                    prompt.localPosition = position;
+                }
+            }
+        }
+
+
+
         public void Initialise(
     QTEDirection direction,
     QTEManager manager,
@@ -84,6 +201,7 @@ namespace MidnightPursuit.QTE
         {
             gameManager = game;
             playerActions = actions;
+            Definition = null;
             RequiredDirection = direction;
             ConfigureObstacleVisual(direction);
 

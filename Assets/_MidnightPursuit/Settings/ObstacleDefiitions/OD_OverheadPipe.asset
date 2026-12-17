@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f710f4d977a931469e5a77ea2536160, type: 3}
+  m_Name: OD_OverheadPipe
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Environment.ObstacleDefinition
+  displayName: Overhead Pipe
+  requiredDirection: 1
+  obstacleSprite: {fileID: 0}
+  obstacleColour: {r: 0.56078434, g: 0.47843137, b: 0.36078432, a: 1}
+  dimensions: {x: 1.8, y: 0.5}
+  bottomHeight: 1.4
+  promptHeight: 2.8

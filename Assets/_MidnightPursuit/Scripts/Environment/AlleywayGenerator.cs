@@ -18,6 +18,11 @@ namespace MidnightPursuit.Environment
 
         [Header("Obstacle References")]
         [SerializeField]
+        private ObstacleDefinition[] obstacleDefinitions;
+
+        public ObstacleDefinition[] ObstacleDefinitions =>
+            obstacleDefinitions;
+        [SerializeField]
         private QTEObstacle obstaclePrefab;
 
         [SerializeField]
@@ -112,6 +117,29 @@ namespace MidnightPursuit.Environment
             GenerateInitialSections();
         }
 
+
+        private bool HasValidObstacleDefinitions()
+        {
+            if (obstacleDefinitions == null ||
+                obstacleDefinitions.Length == 0)
+            {
+                return false;
+            }
+
+            foreach (ObstacleDefinition definition
+                     in obstacleDefinitions)
+            {
+                if (definition == null ||
+                    !definition.HasValidDimensions)
+                {
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+
         private bool HasValidReferences()
         {
             return sectionPrefab != null &&
@@ -121,7 +149,8 @@ namespace MidnightPursuit.Environment
                    qteManager != null &&
                    activationZone != null &&
                    playerActions != null &&
-                   worldMovement != null &&
+                   worldMovement != null && 
+                   HasValidObstacleDefinitions() &&
                    gameManager != null;
         }
 
@@ -239,31 +268,39 @@ namespace MidnightPursuit.Environment
                     obstacleParent
                 );
 
+
                 obstacle.Initialise(
-                    GetNextDirection(),
+                    GetNextObstacleDefinition(),
                     qteManager,
                     activationZone,
                     worldMovement,
                     gameManager,
                     playerActions
                 );
+
             }
         }
 
-        private QTEDirection GetNextDirection()
+
+        private ObstacleDefinition GetNextObstacleDefinition()
         {
             if (randomDirections)
             {
-                return (QTEDirection)
-                    Random.Range(0, 4);
+                int index = Random.Range(
+                    0,
+                    obstacleDefinitions.Length
+                );
+
+                return obstacleDefinitions[index];
             }
 
-            QTEDirection direction =
-                (QTEDirection)(directionIndex % 4);
+            int sequentialIndex =
+                directionIndex % obstacleDefinitions.Length;
 
             directionIndex++;
 
-            return direction;
+            return obstacleDefinitions[sequentialIndex];
         }
+
     }
 }
