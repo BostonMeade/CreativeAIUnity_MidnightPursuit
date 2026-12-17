@@ -46,7 +46,11 @@ namespace MidnightPursuit.Environment
 
         [SerializeField]
         private bool showDebugOverlay = true;
+        [SerializeField]
+        private RoadChoiceController choiceController;
 
+        public RoadChoiceController ChoiceController =>
+            choiceController;
         [SerializeField]
         private RoadCinematicController cinematicController;
 
@@ -129,6 +133,29 @@ namespace MidnightPursuit.Environment
             SetPhase(RoadCrossingPhase.Inactive);
         }
 
+        private void OnEnable()
+        {
+            if (choiceController != null)
+            {
+                choiceController.OnChoiceSelected +=
+                    HandleCrossingChoice;
+
+                choiceController.OnSafeCrossingCompleted +=
+                    HandleSafeCrossingCompleted;
+            }
+        }
+        private void OnDisable()
+        {
+            if (choiceController != null)
+            {
+                choiceController.OnChoiceSelected -=
+                    HandleCrossingChoice;
+
+                choiceController.OnSafeCrossingCompleted -=
+                    HandleSafeCrossingCompleted;
+            }
+        }
+
         private bool HasValidReferences()
         {
             return roadPrefab != null &&
@@ -138,7 +165,7 @@ namespace MidnightPursuit.Environment
                    worldMovement != null &&
                    gameManager != null &&
                    qteManager != null &&
-                   player != null && cinematicController != null;
+                   player != null && choiceController != null && cinematicController != null;
         }
 
         private void Update()
@@ -166,17 +193,19 @@ namespace MidnightPursuit.Environment
                     break;
 
                 case RoadCrossingPhase.Choosing:
-                    UpdatePlaceholderCrossing();
-                    break;
+                case RoadCrossingPhase.SafeCrossing:
                 case RoadCrossingPhase.RiskyCrossing:
+
                     if (gameManager.CurrentState !=
                         GameState.RoadCrossing)
                     {
                         AbortEncounter();
                     }
+
                     break;
             }
         }
+
         public void CompleteCinematicCrossing()
         {
             if (CurrentPhase !=
@@ -185,8 +214,14 @@ namespace MidnightPursuit.Environment
                 return;
             }
 
+            choiceController.RecordOutcome(
+                cinematicController.LastSuccessfulQTEs,
+                cinematicController.LastFailedQTEs
+            );
+
             CompleteCrossing();
         }
+
 
         private void UpdateScheduling()
         {
@@ -275,6 +310,7 @@ namespace MidnightPursuit.Environment
         }
 
 
+
         private void BeginEncounter()
         {
             if (!gameManager.TryChangeState(
@@ -292,23 +328,89 @@ namespace MidnightPursuit.Environment
 
             qteManager.CancelActiveQTE();
 
-            SetPhase(RoadCrossingPhase.RiskyCrossing);
+            SetPhase(RoadCrossingPhase.Choosing);
 
             Debug.Log(
-                "[RoadCrossing] Cinematic encounter started."
+                "[RoadCrossing] Waiting for crossing choice."
             );
 
             OnCrossingStarted?.Invoke();
 
-            if (!cinematicController.BeginSequence(activeRoad))
+            if (!choiceController.BeginChoice(activeRoad))
             {
                 Debug.LogError(
-                    "[RoadCrossing] Unable to start cinematic sequence."
+                    "[RoadCrossing] Unable to begin choice."
                 );
 
                 CompleteCrossing();
             }
         }
+
+        private void HandleCrossingChoice(
+            RoadCrossingChoice choice)
+        {
+            if (CurrentPhase !=
+                RoadCrossingPhase.Choosing ||
+                gameManager.CurrentState !=
+                    GameState.RoadCrossing)
+            {
+                return;
+            }
+
+            switch (choice)
+            {
+                case RoadCrossingChoice.Safe:
+
+                    SetPhase(
+                        RoadCrossingPhase.SafeCrossing
+                    );
+
+                    if (!choiceController.BeginSafeCrossing(
+                            player,
+                            cinematicController.GameplayCamera))
+                    {
+                        Debug.LogError(
+                            "[RoadCrossing] Safe crossing failed to start."
+                        );
+
+                        choiceController.CancelEncounter();
+                        CompleteCrossing();
+                    }
+
+                    break;
+
+                case RoadCrossingChoice.Risky:
+
+                    SetPhase(
+                        RoadCrossingPhase.RiskyCrossing
+                    );
+
+                    if (!cinematicController.BeginSequence(
+                            activeRoad))
+                    {
+                        Debug.LogError(
+                            "[RoadCrossing] Cinematic failed to start."
+                        );
+
+                        choiceController.CancelEncounter();
+                        CompleteCrossing();
+                    }
+
+                    break;
+            }
+        }
+
+        private void HandleSafeCrossingCompleted()
+        {
+            if (CurrentPhase !=
+                RoadCrossingPhase.SafeCrossing)
+            {
+                return;
+            }
+
+            CompleteCrossing();
+        }
+
 
 
         private void UpdatePlaceholderCrossing()
@@ -338,6 +440,11 @@ namespace MidnightPursuit.Environment
             }
 
             SetPhase(RoadCrossingPhase.Departing);
+
+            if (choiceController != null)
+            {
+                choiceController.EndEncounter();
+            }
 
             RemoveActiveRoad();
 
@@ -396,6 +503,11 @@ namespace MidnightPursuit.Environment
                 cinematicController.CancelSequence();
             }
 
+            if (choiceController != null)
+            {
+                choiceController.CancelEncounter();
+            }
+
             RemoveActiveRoad();
 
             if (alleywayGenerator != null)
@@ -439,6 +551,7 @@ namespace MidnightPursuit.Environment
         }
 
 
+
         [ContextMenu("Testing/Complete Crossing")]
         private void DebugCompleteCrossing()
         {
@@ -448,19 +561,32 @@ namespace MidnightPursuit.Environment
                 return;
             }
 
-            if (CurrentPhase ==
-                RoadCrossingPhase.RiskyCrossing)
+            switch (CurrentPhase)
             {
-                cinematicController.ForceCompleteSequence();
-                return;
-            }
+                case RoadCrossingPhase.Choosing:
 
-            if (CurrentPhase ==
-                RoadCrossingPhase.Choosing)
-            {
-                CompleteCrossing();
+                    choiceController.SelectChoice(
+                        RoadCrossingChoice.Safe
+                    );
+
+                    break;
+
+                case RoadCrossingPhase.SafeCrossing:
+
+                    choiceController
+                        .ForceCompleteSafeCrossing();
+
+                    break;
+
+                case RoadCrossingPhase.RiskyCrossing:
+
+                    cinematicController
+                        .ForceCompleteSequence();
+
+                    break;
             }
         }
+
 
 
         private void OnGUI()

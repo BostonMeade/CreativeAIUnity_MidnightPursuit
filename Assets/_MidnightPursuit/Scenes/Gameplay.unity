@@ -795,6 +795,7 @@ Transform:
   - {fileID: 1426690177}
   - {fileID: 1172948710}
   - {fileID: 81089625}
+  - {fileID: 2047994027}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -1560,6 +1561,7 @@ MonoBehaviour:
   maximumRoadInterval: 35
   placeholderCrossingDuration: 4
   showDebugOverlay: 1
+  choiceController: {fileID: 2047994028}
   cinematicController: {fileID: 81089626}
 --- !u!1 &1208506452
 GameObject:
@@ -2723,6 +2725,64 @@ Transform:
   - {fileID: 910515657}
   m_Father: {fileID: 926655596}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2047994026
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2047994027}
+  - component: {fileID: 2047994028}
+  m_Layer: 0
+  m_Name: RoadChoiceController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2047994027
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2047994026}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.22349, y: -1.19418, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2047994028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2047994026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 995a7d2cdc46e2f4bb8978ffa8d3c73b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Environment.RoadChoiceController
+  gameManager: {fileID: 1592557851}
+  inputManager: {fileID: 213126034}
+  activationZone: {fileID: 18972117}
+  choiceDuration: 3
+  trafficWaitDuration: 2
+  safeMovementDuration: 2
+  trafficClearDistance: 20
+  safeDistanceModifier: 5
+  riskyThreeSuccesses: -10
+  riskyTwoSuccesses: -5
+  riskyOneSuccess: 5
+  riskyZeroSuccesses: 15
+  showChoiceOverlay: 1
+  outcomeDisplayDuration: 2
 --- !u!1 &2072641331
 GameObject:
   m_ObjectHideFlags: 0

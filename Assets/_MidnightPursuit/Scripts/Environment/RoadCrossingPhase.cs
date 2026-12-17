@@ -9,6 +9,6 @@ namespace MidnightPursuit.Environment
         SafeCrossing,
         RiskyCrossing,
         Resolving,
-        Departing
+        Departing, 
     }
 }
