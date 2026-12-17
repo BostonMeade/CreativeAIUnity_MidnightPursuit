@@ -3,6 +3,7 @@ using UnityEngine;
 using MidnightPursuit.Core;
 using MidnightPursuit.Environment;
 using MidnightPursuit.Player;
+using System;
 
 namespace MidnightPursuit.QTE
 {
@@ -50,6 +51,10 @@ namespace MidnightPursuit.QTE
 
         private bool initialised;
         private bool resolved;
+
+        public static event Action<QTEObstacle, QTEResult>
+    OnObstacleResolved;
+
 
         public QTEDirection RequiredDirection
         {
@@ -435,6 +440,8 @@ namespace MidnightPursuit.QTE
             Debug.Log(
                 $"[QTEObstacle] {RequiredDirection}: {result}"
             );
+
+            OnObstacleResolved?.Invoke(this, Result);
         }
 
         private void SetPromptColour(Color colour)
