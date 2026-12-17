@@ -93,6 +93,58 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 1.3 – Game State Management
+
+**Human contributions:** Integrated the game state scripts, configured GameManager references, executed automated validation and completed practical gameplay testing.
+
+**AI contributions:** Generated GameState, GameManager and GameStateValidator scripts. Provided state machine architecture, transition rules, implementation instructions, interactive conceptual preview and manual testing checklist.
+
+**Human design decisions:** Retained the established gameplay progression involving pursuit, road crossings, combat, apprehension, victory and defeat.
+
+**AI technical decisions:** Centralised state management, restricted state transitions, terminal game states, independent pause functionality, event-based notifications, pursuit timer and temporary Inspector testing controls.
+
+**Issues encountered:** None reported.
+
+**Manual testing results:** 37/37 passed.
+
+**Automated validation:** 47/47 passed.
+
+**Estimated development time:** 15–20 minutes.
+
+**Actual development time:** 7 minutes.
+
+**Status:** Complete.
+
+## Milestone 2.1 – QTE Architecture
+
+**Human contributions:** Integrated QTE and input scripts, configured scene references, executed automated validation and completed practical gameplay testing.
+
+**AI contributions:** Generated QTEDirection, QTEResult, QTEChallenge, InputManager, QTEManager and QTEArchitectureValidator scripts. Provided implementation instructions, conceptual QTE demonstration and manual testing checklist.
+
+**Human design decisions:** Explicitly requested a simple tutorial explaining how to press displayed directional buttons in time with the activation line. Tutorial functionality is now a mandatory core requirement.
+
+**AI technical decisions:** Separated QTE evaluation from Unity scene components, implemented event-based input and resolution, configurable timing tolerances, single-resolution protection, state-based cancellation and temporary development testing controls.
+
+**Additional functionality:** Connected the existing Escape input binding to the pause system.
+
+**Tutorial planning:** Proposed an interactive practice sequence using the actual QTE mechanics. Added provisional Milestone 8.4 – Interactive Tutorial, with tutorial integration testing planned for Milestone 9.1.
+
+**Issues encountered:** None reported.
+
+**Manual testing results:** 37/37 passed.
+
+**Automated validation:** 52/52 passed.
+
+**Estimated development time:** 25–30 minutes.
+
+**Actual development time:** 10 minutes.
+
+**Status:** Complete.
+
+### Major milestone checkpoint
+
+Milestone 1 – Gameplay Foundation has been completed in 34 minutes against an original allocation of 60 minutes. All reported manual tests and automated validation checks passed.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

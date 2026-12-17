@@ -250,6 +250,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 213126033}
+  - component: {fileID: 213126034}
   m_Layer: 0
   m_Name: InputManager
   m_TagString: Untagged
@@ -272,6 +273,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 614454363}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &213126034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213126032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c657bcf6882b4ab4791489278ce01100, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Core.InputManager
+  inputActions: {fileID: -944628639613478452, guid: b09b61be37a9c9e42b3568617a0f67ff, type: 3}
+  gameManager: {fileID: 1592557851}
 --- !u!1 &271075519
 GameObject:
   m_ObjectHideFlags: 0
@@ -518,6 +533,7 @@ Transform:
   - {fileID: 1592557850}
   - {fileID: 780499273}
   - {fileID: 213126033}
+  - {fileID: 737928017}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &647373959
@@ -690,6 +706,56 @@ Transform:
   - {fileID: 515743444}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &737928016
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 737928017}
+  - component: {fileID: 737928018}
+  m_Layer: 0
+  m_Name: QTEManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &737928017
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 737928016}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614454363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &737928018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 737928016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0901ff1d1df67f3479fcf3b513167af9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.QTE.QTEManager
+  inputManager: {fileID: 213126034}
+  gameManager: {fileID: 1592557851}
+  earlyTolerance: 0.3
+  lateTolerance: 0.2
+  testLeadTime: 2
+  showDebugOverlay: 1
 --- !u!1 &780499271
 GameObject:
   m_ObjectHideFlags: 0
@@ -1307,6 +1373,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1592557850}
+  - component: {fileID: 1592557851}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -1329,6 +1396,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 614454363}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1592557851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592557849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a769c79466043344fb52340a58e8d495, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Core.GameManager
+  worldMovement: {fileID: 780499272}
+  currentState: 0
+  isPaused: 0
+  elapsedPursuitTime: 0
 --- !u!1 &1632502104
 GameObject:
   m_ObjectHideFlags: 0
