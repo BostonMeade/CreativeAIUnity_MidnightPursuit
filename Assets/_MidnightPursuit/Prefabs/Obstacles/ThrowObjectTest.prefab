@@ -265,6 +265,24 @@ MonoBehaviour:
   activationPrompt: {fileID: 2834707384121029449}
   promptBackground: {fileID: 6136549871252127396}
   promptText: {fileID: 365556987987939204}
+  artworkRenderer: {fileID: 2797713385950805247}
+  artwork:
+  - displayName: Glass Bottle
+    sprite: {fileID: 21300000, guid: bb9e3650906f8f641a15f3ebf5358ef6, type: 3}
+    worldWidth: 0.34
+    worldHeight: 0.8
+  - displayName: Brick
+    sprite: {fileID: 21300000, guid: 45d019f068904394db5319edcf687680, type: 3}
+    worldWidth: 0.69
+    worldHeight: 0.34
+  - displayName: Tin Can
+    sprite: {fileID: 21300000, guid: 21ab62fee832cd440943a051d9c9c9aa, type: 3}
+    worldWidth: 0.46
+    worldHeight: 0.57
+  - displayName: Wooden Plank
+    sprite: {fileID: 21300000, guid: e6d311cf4d246d64089add8687331139, type: 3}
+    worldWidth: 1
+    worldHeight: 0.29
   pendingColour: {r: 1, g: 1, b: 1, a: 1}
   activeColour: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   successColour: {r: 0, g: 1, b: 0, a: 1}

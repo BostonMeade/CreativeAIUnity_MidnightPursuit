@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Environment.ObstacleDefinition
   displayName: Debris
   requiredDirection: 2
-  obstacleSprite: {fileID: 0}
-  obstacleColour: {r: 0.4, g: 0.54901963, b: 0.6, a: 1}
-  dimensions: {x: 0.1, y: 1.2}
+  obstacleSprite: {fileID: -8021762871399956087, guid: fb5d2f9049b994d48a23ecc75619166f, type: 3}
+  obstacleColour: {r: 1, g: 1, b: 1, a: 1}
+  dimensions: {x: 1, y: 1}
   bottomHeight: 0
   promptHeight: 2.8

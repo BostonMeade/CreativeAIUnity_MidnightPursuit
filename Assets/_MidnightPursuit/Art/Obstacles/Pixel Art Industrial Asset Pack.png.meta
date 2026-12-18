@@ -1,0 +1,7306 @@
+fileFormatVersion: 2
+guid: adaedda5adf296e4b98468ad0e9683df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1629364739183305478
+    second: Pixel Art Industrial Asset Pack_0
+  - first:
+      213: -2299017580876499946
+    second: Pixel Art Industrial Asset Pack_1
+  - first:
+      213: 6916213348788947047
+    second: Pixel Art Industrial Asset Pack_2
+  - first:
+      213: 3636749250246931599
+    second: Pixel Art Industrial Asset Pack_3
+  - first:
+      213: -7148266848600062700
+    second: Pixel Art Industrial Asset Pack_4
+  - first:
+      213: -5498314605594546257
+    second: Pixel Art Industrial Asset Pack_5
+  - first:
+      213: -7505866209687033276
+    second: Pixel Art Industrial Asset Pack_6
+  - first:
+      213: -8457291014411008692
+    second: Pixel Art Industrial Asset Pack_7
+  - first:
+      213: -3930400828244136008
+    second: Pixel Art Industrial Asset Pack_8
+  - first:
+      213: 506001039231032205
+    second: Pixel Art Industrial Asset Pack_9
+  - first:
+      213: 7625339883456091974
+    second: Pixel Art Industrial Asset Pack_10
+  - first:
+      213: 5874802083557297131
+    second: Pixel Art Industrial Asset Pack_11
+  - first:
+      213: -1230584814774333634
+    second: Pixel Art Industrial Asset Pack_12
+  - first:
+      213: 181282832774763002
+    second: Pixel Art Industrial Asset Pack_13
+  - first:
+      213: -358189103391804919
+    second: Pixel Art Industrial Asset Pack_14
+  - first:
+      213: 8623828550061835554
+    second: Pixel Art Industrial Asset Pack_15
+  - first:
+      213: -7486167066478886130
+    second: Pixel Art Industrial Asset Pack_16
+  - first:
+      213: 7879568343597986142
+    second: Pixel Art Industrial Asset Pack_17
+  - first:
+      213: -1075540643890802084
+    second: Pixel Art Industrial Asset Pack_18
+  - first:
+      213: 183319911293667819
+    second: Pixel Art Industrial Asset Pack_19
+  - first:
+      213: -6261378010616563780
+    second: Pixel Art Industrial Asset Pack_20
+  - first:
+      213: -409841108820568374
+    second: Pixel Art Industrial Asset Pack_21
+  - first:
+      213: 7694273413723610053
+    second: Pixel Art Industrial Asset Pack_22
+  - first:
+      213: 1464198742671807409
+    second: Pixel Art Industrial Asset Pack_23
+  - first:
+      213: -6092365703715151853
+    second: Pixel Art Industrial Asset Pack_24
+  - first:
+      213: 5421288073417244839
+    second: Pixel Art Industrial Asset Pack_25
+  - first:
+      213: -5006536523353092773
+    second: Pixel Art Industrial Asset Pack_26
+  - first:
+      213: 8239788676103689693
+    second: Pixel Art Industrial Asset Pack_27
+  - first:
+      213: -8300173548391162396
+    second: Pixel Art Industrial Asset Pack_28
+  - first:
+      213: -7259027237665634109
+    second: Pixel Art Industrial Asset Pack_29
+  - first:
+      213: 721789284811230274
+    second: Pixel Art Industrial Asset Pack_30
+  - first:
+      213: 692576863098034464
+    second: Pixel Art Industrial Asset Pack_31
+  - first:
+      213: -6869449926302766418
+    second: Pixel Art Industrial Asset Pack_32
+  - first:
+      213: -2024175421045454746
+    second: Pixel Art Industrial Asset Pack_33
+  - first:
+      213: -3293844149873587903
+    second: Pixel Art Industrial Asset Pack_34
+  - first:
+      213: -7650128813998639889
+    second: Pixel Art Industrial Asset Pack_35
+  - first:
+      213: -8560055858073667767
+    second: Pixel Art Industrial Asset Pack_36
+  - first:
+      213: 1479768698666355516
+    second: Pixel Art Industrial Asset Pack_37
+  - first:
+      213: 7063173291323577249
+    second: Pixel Art Industrial Asset Pack_38
+  - first:
+      213: 990396739420972832
+    second: Pixel Art Industrial Asset Pack_39
+  - first:
+      213: 711113836583643221
+    second: Pixel Art Industrial Asset Pack_40
+  - first:
+      213: -6887380091250678261
+    second: Pixel Art Industrial Asset Pack_41
+  - first:
+      213: 491638875127902
+    second: Pixel Art Industrial Asset Pack_42
+  - first:
+      213: 5399371895798809488
+    second: Pixel Art Industrial Asset Pack_43
+  - first:
+      213: -2029718387780078614
+    second: Pixel Art Industrial Asset Pack_44
+  - first:
+      213: -5949982119667246879
+    second: Pixel Art Industrial Asset Pack_45
+  - first:
+      213: 8409431235853255936
+    second: Pixel Art Industrial Asset Pack_46
+  - first:
+      213: -1817393149618607181
+    second: Pixel Art Industrial Asset Pack_47
+  - first:
+      213: -932137061507063457
+    second: Pixel Art Industrial Asset Pack_48
+  - first:
+      213: 9104305148070851082
+    second: Pixel Art Industrial Asset Pack_49
+  - first:
+      213: 6413080330990087189
+    second: Pixel Art Industrial Asset Pack_50
+  - first:
+      213: -7700852322236743210
+    second: Pixel Art Industrial Asset Pack_51
+  - first:
+      213: 7268296819337492010
+    second: Pixel Art Industrial Asset Pack_52
+  - first:
+      213: -459792857788065716
+    second: Pixel Art Industrial Asset Pack_53
+  - first:
+      213: 5622393249558198839
+    second: Pixel Art Industrial Asset Pack_54
+  - first:
+      213: 1166337137894817223
+    second: Pixel Art Industrial Asset Pack_55
+  - first:
+      213: -9166924448818188585
+    second: Pixel Art Industrial Asset Pack_56
+  - first:
+      213: 7796737889990129260
+    second: Pixel Art Industrial Asset Pack_57
+  - first:
+      213: -1081838979068338959
+    second: Pixel Art Industrial Asset Pack_58
+  - first:
+      213: -4064363265801537041
+    second: Pixel Art Industrial Asset Pack_59
+  - first:
+      213: 2531025080112180831
+    second: Pixel Art Industrial Asset Pack_60
+  - first:
+      213: 8024679899828323376
+    second: Pixel Art Industrial Asset Pack_61
+  - first:
+      213: -186534893514484340
+    second: Pixel Art Industrial Asset Pack_62
+  - first:
+      213: 3471500890083372496
+    second: Pixel Art Industrial Asset Pack_63
+  - first:
+      213: -3862098824699261770
+    second: Pixel Art Industrial Asset Pack_64
+  - first:
+      213: 8034689246252645052
+    second: Pixel Art Industrial Asset Pack_65
+  - first:
+      213: -3520676059612970342
+    second: Pixel Art Industrial Asset Pack_66
+  - first:
+      213: 172605373009099207
+    second: Pixel Art Industrial Asset Pack_67
+  - first:
+      213: 5337186506066545986
+    second: Pixel Art Industrial Asset Pack_68
+  - first:
+      213: 655904165949839128
+    second: Pixel Art Industrial Asset Pack_69
+  - first:
+      213: 73261424391916031
+    second: Pixel Art Industrial Asset Pack_70
+  - first:
+      213: -4691507332855563708
+    second: Pixel Art Industrial Asset Pack_71
+  - first:
+      213: -3072287845967812403
+    second: Pixel Art Industrial Asset Pack_72
+  - first:
+      213: 7959568073050301526
+    second: Pixel Art Industrial Asset Pack_73
+  - first:
+      213: 8883189474073466941
+    second: Pixel Art Industrial Asset Pack_74
+  - first:
+      213: 8193148282546930818
+    second: Pixel Art Industrial Asset Pack_75
+  - first:
+      213: 8990136602901163885
+    second: Pixel Art Industrial Asset Pack_76
+  - first:
+      213: -2088201401796700505
+    second: Pixel Art Industrial Asset Pack_77
+  - first:
+      213: -6416935069330481361
+    second: Pixel Art Industrial Asset Pack_78
+  - first:
+      213: -5075521062953003184
+    second: Pixel Art Industrial Asset Pack_79
+  - first:
+      213: 1783267971448581844
+    second: Pixel Art Industrial Asset Pack_80
+  - first:
+      213: 2772854826354431917
+    second: Pixel Art Industrial Asset Pack_81
+  - first:
+      213: -7079704825646579098
+    second: Pixel Art Industrial Asset Pack_82
+  - first:
+      213: 7766602009548099695
+    second: Pixel Art Industrial Asset Pack_83
+  - first:
+      213: 5465144347944413176
+    second: Pixel Art Industrial Asset Pack_84
+  - first:
+      213: 3759429848952912431
+    second: Pixel Art Industrial Asset Pack_85
+  - first:
+      213: -5789101295927935691
+    second: Pixel Art Industrial Asset Pack_86
+  - first:
+      213: 2946299781121023948
+    second: Pixel Art Industrial Asset Pack_87
+  - first:
+      213: 3195268910740261112
+    second: Pixel Art Industrial Asset Pack_88
+  - first:
+      213: 4452777698896824817
+    second: Pixel Art Industrial Asset Pack_89
+  - first:
+      213: 7076037850318801776
+    second: Pixel Art Industrial Asset Pack_90
+  - first:
+      213: -7069126513364102617
+    second: Pixel Art Industrial Asset Pack_91
+  - first:
+      213: -5277464170846068252
+    second: Pixel Art Industrial Asset Pack_92
+  - first:
+      213: 3133303344077690440
+    second: Pixel Art Industrial Asset Pack_93
+  - first:
+      213: 1722741091013672081
+    second: Pixel Art Industrial Asset Pack_94
+  - first:
+      213: 8593640730257655628
+    second: Pixel Art Industrial Asset Pack_95
+  - first:
+      213: 3135334490808824723
+    second: Pixel Art Industrial Asset Pack_96
+  - first:
+      213: 2334255011237371027
+    second: Pixel Art Industrial Asset Pack_97
+  - first:
+      213: 2106153298093381132
+    second: Pixel Art Industrial Asset Pack_98
+  - first:
+      213: 2272857837744433222
+    second: Pixel Art Industrial Asset Pack_99
+  - first:
+      213: -7944021985831251748
+    second: Pixel Art Industrial Asset Pack_100
+  - first:
+      213: -2304273255919372754
+    second: Pixel Art Industrial Asset Pack_101
+  - first:
+      213: 6581412322187571344
+    second: Pixel Art Industrial Asset Pack_102
+  - first:
+      213: -7521932434089098699
+    second: Pixel Art Industrial Asset Pack_103
+  - first:
+      213: -7706846759578952432
+    second: Pixel Art Industrial Asset Pack_104
+  - first:
+      213: 6618449975253639815
+    second: Pixel Art Industrial Asset Pack_105
+  - first:
+      213: 3587680179667298530
+    second: Pixel Art Industrial Asset Pack_106
+  - first:
+      213: 7803004737741498337
+    second: Pixel Art Industrial Asset Pack_107
+  - first:
+      213: -7773676278622906781
+    second: Pixel Art Industrial Asset Pack_108
+  - first:
+      213: 2958436998773799915
+    second: Pixel Art Industrial Asset Pack_109
+  - first:
+      213: 3817544689589919063
+    second: Pixel Art Industrial Asset Pack_110
+  - first:
+      213: 4729705317415249798
+    second: Pixel Art Industrial Asset Pack_111
+  - first:
+      213: 8547908718878173035
+    second: Pixel Art Industrial Asset Pack_112
+  - first:
+      213: -8978305203043056050
+    second: Pixel Art Industrial Asset Pack_113
+  - first:
+      213: -6482336118588190874
+    second: Pixel Art Industrial Asset Pack_114
+  - first:
+      213: -7587881766706769256
+    second: Pixel Art Industrial Asset Pack_115
+  - first:
+      213: -6054230899184201376
+    second: Pixel Art Industrial Asset Pack_116
+  - first:
+      213: -7568208238308321254
+    second: Pixel Art Industrial Asset Pack_117
+  - first:
+      213: -5134752337520312059
+    second: Pixel Art Industrial Asset Pack_118
+  - first:
+      213: -8119218596890696348
+    second: Pixel Art Industrial Asset Pack_119
+  - first:
+      213: 1368965703768888015
+    second: Pixel Art Industrial Asset Pack_120
+  - first:
+      213: 5306554065503738891
+    second: Pixel Art Industrial Asset Pack_121
+  - first:
+      213: 4278803582197603105
+    second: Pixel Art Industrial Asset Pack_122
+  - first:
+      213: -6449381085567485033
+    second: Pixel Art Industrial Asset Pack_123
+  - first:
+      213: 6160493298171810932
+    second: Pixel Art Industrial Asset Pack_124
+  - first:
+      213: -2310199836041888355
+    second: Pixel Art Industrial Asset Pack_125
+  - first:
+      213: 8629551162156705186
+    second: Pixel Art Industrial Asset Pack_126
+  - first:
+      213: -8690018857557551298
+    second: Pixel Art Industrial Asset Pack_127
+  - first:
+      213: -4036804458000831197
+    second: Pixel Art Industrial Asset Pack_128
+  - first:
+      213: -7619761543170437649
+    second: Pixel Art Industrial Asset Pack_129
+  - first:
+      213: 8253802617282329362
+    second: Pixel Art Industrial Asset Pack_130
+  - first:
+      213: -2185135119605105759
+    second: Pixel Art Industrial Asset Pack_131
+  - first:
+      213: -1984472465067549289
+    second: Pixel Art Industrial Asset Pack_132
+  - first:
+      213: -6288759664737219747
+    second: Pixel Art Industrial Asset Pack_133
+  - first:
+      213: -3512523317813515850
+    second: Pixel Art Industrial Asset Pack_134
+  - first:
+      213: 4083786773885512415
+    second: Pixel Art Industrial Asset Pack_135
+  - first:
+      213: -5652220017693417635
+    second: Pixel Art Industrial Asset Pack_136
+  - first:
+      213: -1293057168857464741
+    second: Pixel Art Industrial Asset Pack_137
+  - first:
+      213: 7158204546797956649
+    second: Pixel Art Industrial Asset Pack_138
+  - first:
+      213: 6847350002865526748
+    second: Pixel Art Industrial Asset Pack_139
+  - first:
+      213: -4988586937252254456
+    second: Pixel Art Industrial Asset Pack_140
+  - first:
+      213: 5827728924729665496
+    second: Pixel Art Industrial Asset Pack_141
+  - first:
+      213: 5983814570301143102
+    second: Pixel Art Industrial Asset Pack_142
+  - first:
+      213: -7698082595736183523
+    second: Pixel Art Industrial Asset Pack_143
+  - first:
+      213: 4941158621675105367
+    second: Pixel Art Industrial Asset Pack_144
+  - first:
+      213: 9189226506131580991
+    second: Pixel Art Industrial Asset Pack_145
+  - first:
+      213: -6103075682846905495
+    second: Pixel Art Industrial Asset Pack_146
+  - first:
+      213: -1509071910811770023
+    second: Pixel Art Industrial Asset Pack_147
+  - first:
+      213: -249108942156648100
+    second: Pixel Art Industrial Asset Pack_148
+  - first:
+      213: -3325403174727975233
+    second: Pixel Art Industrial Asset Pack_149
+  - first:
+      213: -5363036291711119100
+    second: Pixel Art Industrial Asset Pack_150
+  - first:
+      213: -4524142531145377907
+    second: Pixel Art Industrial Asset Pack_151
+  - first:
+      213: -3505916650289071291
+    second: Pixel Art Industrial Asset Pack_152
+  - first:
+      213: 7012277521384971712
+    second: Pixel Art Industrial Asset Pack_153
+  - first:
+      213: 2772929573732872717
+    second: Pixel Art Industrial Asset Pack_154
+  - first:
+      213: 8711670950521240909
+    second: Pixel Art Industrial Asset Pack_155
+  - first:
+      213: -5299668174908917992
+    second: Pixel Art Industrial Asset Pack_156
+  - first:
+      213: -669163492065222994
+    second: Pixel Art Industrial Asset Pack_157
+  - first:
+      213: -2654572916943912268
+    second: Pixel Art Industrial Asset Pack_158
+  - first:
+      213: 8320085726883269670
+    second: Pixel Art Industrial Asset Pack_159
+  - first:
+      213: 5965600291480619865
+    second: Pixel Art Industrial Asset Pack_160
+  - first:
+      213: 8886119324856698758
+    second: Pixel Art Industrial Asset Pack_161
+  - first:
+      213: -1019004674066579074
+    second: Pixel Art Industrial Asset Pack_162
+  - first:
+      213: -4020153958686251437
+    second: Pixel Art Industrial Asset Pack_163
+  - first:
+      213: 6282496044038296084
+    second: Pixel Art Industrial Asset Pack_164
+  - first:
+      213: 8390454174357459224
+    second: Pixel Art Industrial Asset Pack_165
+  - first:
+      213: 6008678394154743601
+    second: Pixel Art Industrial Asset Pack_166
+  - first:
+      213: 5659835796869591777
+    second: Pixel Art Industrial Asset Pack_167
+  - first:
+      213: 6791523088059789342
+    second: Pixel Art Industrial Asset Pack_168
+  - first:
+      213: -6937373860393071255
+    second: Pixel Art Industrial Asset Pack_169
+  - first:
+      213: 7076388997760800838
+    second: Pixel Art Industrial Asset Pack_170
+  - first:
+      213: -4659488540762432090
+    second: Pixel Art Industrial Asset Pack_171
+  - first:
+      213: -7773227929557351253
+    second: Pixel Art Industrial Asset Pack_172
+  - first:
+      213: 7297155750508009614
+    second: Pixel Art Industrial Asset Pack_173
+  - first:
+      213: 3108282253826207831
+    second: Pixel Art Industrial Asset Pack_174
+  - first:
+      213: -3824211998397949535
+    second: Pixel Art Industrial Asset Pack_175
+  - first:
+      213: 1103442153411375023
+    second: Pixel Art Industrial Asset Pack_176
+  - first:
+      213: -3363132051481647928
+    second: Pixel Art Industrial Asset Pack_177
+  - first:
+      213: 8494345831085451524
+    second: Pixel Art Industrial Asset Pack_178
+  - first:
+      213: 1110654179788669661
+    second: Pixel Art Industrial Asset Pack_179
+  - first:
+      213: 4185177892869615313
+    second: Pixel Art Industrial Asset Pack_180
+  - first:
+      213: -3332779965165222280
+    second: Pixel Art Industrial Asset Pack_181
+  - first:
+      213: -6529813574881164761
+    second: Pixel Art Industrial Asset Pack_182
+  - first:
+      213: -5843628543699590195
+    second: Pixel Art Industrial Asset Pack_183
+  - first:
+      213: 2048031953270500817
+    second: Pixel Art Industrial Asset Pack_184
+  - first:
+      213: -5492118913462483807
+    second: Pixel Art Industrial Asset Pack_185
+  - first:
+      213: 2327684849982359276
+    second: Pixel Art Industrial Asset Pack_186
+  - first:
+      213: 6815589955089207910
+    second: Pixel Art Industrial Asset Pack_187
+  - first:
+      213: -6404512452475588277
+    second: Pixel Art Industrial Asset Pack_188
+  - first:
+      213: 4877237048429831334
+    second: Pixel Art Industrial Asset Pack_189
+  - first:
+      213: 2343899524030785188
+    second: Pixel Art Industrial Asset Pack_190
+  - first:
+      213: 570900187049490969
+    second: Pixel Art Industrial Asset Pack_191
+  - first:
+      213: 3601865906799617440
+    second: Pixel Art Industrial Asset Pack_192
+  - first:
+      213: 1265054445147525247
+    second: Pixel Art Industrial Asset Pack_193
+  - first:
+      213: -4627398457419456354
+    second: Pixel Art Industrial Asset Pack_194
+  - first:
+      213: -4096097786416134032
+    second: Pixel Art Industrial Asset Pack_195
+  - first:
+      213: 5068339747730304201
+    second: Pixel Art Industrial Asset Pack_196
+  - first:
+      213: -6325236762536964307
+    second: Pixel Art Industrial Asset Pack_197
+  - first:
+      213: -1608519189630840304
+    second: Pixel Art Industrial Asset Pack_198
+  - first:
+      213: -666327947355055046
+    second: Pixel Art Industrial Asset Pack_199
+  - first:
+      213: -84736908627064129
+    second: Pixel Art Industrial Asset Pack_200
+  - first:
+      213: 7003089762329641149
+    second: Pixel Art Industrial Asset Pack_201
+  - first:
+      213: -302483005200943921
+    second: Pixel Art Industrial Asset Pack_202
+  - first:
+      213: 7345296413977867421
+    second: Pixel Art Industrial Asset Pack_203
+  - first:
+      213: -3971884691511476826
+    second: Pixel Art Industrial Asset Pack_204
+  - first:
+      213: 6372825953624562066
+    second: Pixel Art Industrial Asset Pack_205
+  - first:
+      213: 8071636725667664925
+    second: Pixel Art Industrial Asset Pack_206
+  - first:
+      213: -7778853916424239460
+    second: Pixel Art Industrial Asset Pack_207
+  - first:
+      213: -3315561672574096158
+    second: Pixel Art Industrial Asset Pack_208
+  - first:
+      213: 4322312945853440112
+    second: Pixel Art Industrial Asset Pack_209
+  - first:
+      213: 1287357669999806237
+    second: Pixel Art Industrial Asset Pack_210
+  - first:
+      213: -4409970682384630048
+    second: Pixel Art Industrial Asset Pack_211
+  - first:
+      213: 8698056542139652305
+    second: Pixel Art Industrial Asset Pack_212
+  - first:
+      213: 5994500464483500978
+    second: Pixel Art Industrial Asset Pack_213
+  - first:
+      213: 7007090101056084638
+    second: Pixel Art Industrial Asset Pack_214
+  - first:
+      213: -7846943142959067927
+    second: Pixel Art Industrial Asset Pack_215
+  - first:
+      213: 8737489567636149885
+    second: Pixel Art Industrial Asset Pack_216
+  - first:
+      213: -2927786275126151002
+    second: Pixel Art Industrial Asset Pack_217
+  - first:
+      213: -3376484795829081161
+    second: Pixel Art Industrial Asset Pack_218
+  - first:
+      213: 629583259317395274
+    second: Pixel Art Industrial Asset Pack_219
+  - first:
+      213: 8955165692680856496
+    second: Pixel Art Industrial Asset Pack_220
+  - first:
+      213: 2029674331393765248
+    second: Pixel Art Industrial Asset Pack_221
+  - first:
+      213: 5490599042159738509
+    second: Pixel Art Industrial Asset Pack_222
+  - first:
+      213: 931836486541602153
+    second: Pixel Art Industrial Asset Pack_223
+  - first:
+      213: -1653460967385220498
+    second: Pixel Art Industrial Asset Pack_224
+  - first:
+      213: -1990209719969392700
+    second: Pixel Art Industrial Asset Pack_225
+  - first:
+      213: -8481155234646568772
+    second: Pixel Art Industrial Asset Pack_226
+  - first:
+      213: 2395227303777470069
+    second: Pixel Art Industrial Asset Pack_227
+  - first:
+      213: -7347804614465145454
+    second: Pixel Art Industrial Asset Pack_228
+  - first:
+      213: -4793401833950634454
+    second: Pixel Art Industrial Asset Pack_229
+  - first:
+      213: -921321785933129328
+    second: Pixel Art Industrial Asset Pack_230
+  - first:
+      213: -1333629856198636533
+    second: Pixel Art Industrial Asset Pack_231
+  - first:
+      213: 4510395740087313951
+    second: Pixel Art Industrial Asset Pack_232
+  - first:
+      213: -9071086901721063036
+    second: Pixel Art Industrial Asset Pack_233
+  - first:
+      213: -4261738426180089348
+    second: Pixel Art Industrial Asset Pack_234
+  - first:
+      213: -241832709273133392
+    second: Pixel Art Industrial Asset Pack_235
+  - first:
+      213: 2794124152336675453
+    second: Pixel Art Industrial Asset Pack_236
+  - first:
+      213: -3749017188610148048
+    second: Pixel Art Industrial Asset Pack_237
+  - first:
+      213: -8589283502110914586
+    second: Pixel Art Industrial Asset Pack_238
+  - first:
+      213: -7420788166341986730
+    second: Pixel Art Industrial Asset Pack_239
+  - first:
+      213: -6048872603210335079
+    second: Pixel Art Industrial Asset Pack_240
+  - first:
+      213: -3757720976235080573
+    second: Pixel Art Industrial Asset Pack_241
+  - first:
+      213: 3425346422195356081
+    second: Pixel Art Industrial Asset Pack_242
+  - first:
+      213: -2558954113119890569
+    second: Pixel Art Industrial Asset Pack_243
+  - first:
+      213: 7864369212752945221
+    second: Pixel Art Industrial Asset Pack_244
+  - first:
+      213: -5173346948771068797
+    second: Pixel Art Industrial Asset Pack_245
+  - first:
+      213: 6906898062237416373
+    second: Pixel Art Industrial Asset Pack_246
+  - first:
+      213: 849463741824896255
+    second: Pixel Art Industrial Asset Pack_247
+  - first:
+      213: 8178412320586701573
+    second: Pixel Art Industrial Asset Pack_248
+  - first:
+      213: 6900722383990534135
+    second: Pixel Art Industrial Asset Pack_249
+  - first:
+      213: -4691875162006752457
+    second: Pixel Art Industrial Asset Pack_250
+  - first:
+      213: 8068145306959142448
+    second: Pixel Art Industrial Asset Pack_251
+  - first:
+      213: 2051893362840237821
+    second: Pixel Art Industrial Asset Pack_252
+  - first:
+      213: -3829184098735625109
+    second: Pixel Art Industrial Asset Pack_253
+  - first:
+      213: -1478686914266852202
+    second: Pixel Art Industrial Asset Pack_254
+  - first:
+      213: 6183055626431734431
+    second: Pixel Art Industrial Asset Pack_255
+  - first:
+      213: -736969000450554642
+    second: Pixel Art Industrial Asset Pack_256
+  - first:
+      213: -3650551271248828603
+    second: Pixel Art Industrial Asset Pack_257
+  - first:
+      213: -2428120219586988621
+    second: Pixel Art Industrial Asset Pack_258
+  - first:
+      213: -4277395385184156362
+    second: Pixel Art Industrial Asset Pack_259
+  - first:
+      213: -5156106786007253033
+    second: Pixel Art Industrial Asset Pack_260
+  - first:
+      213: 6835736152883009327
+    second: Pixel Art Industrial Asset Pack_261
+  - first:
+      213: -2805443462220395087
+    second: Pixel Art Industrial Asset Pack_262
+  - first:
+      213: -5963265937507672494
+    second: Pixel Art Industrial Asset Pack_263
+  - first:
+      213: -1710515959916302412
+    second: Pixel Art Industrial Asset Pack_264
+  - first:
+      213: -2197047819522869094
+    second: Pixel Art Industrial Asset Pack_265
+  - first:
+      213: 4440233920794327160
+    second: Pixel Art Industrial Asset Pack_266
+  - first:
+      213: -4316931345765739866
+    second: Pixel Art Industrial Asset Pack_267
+  - first:
+      213: -3189436100091932261
+    second: Pixel Art Industrial Asset Pack_268
+  - first:
+      213: -333102787105609447
+    second: Pixel Art Industrial Asset Pack_269
+  - first:
+      213: -1274330192726297867
+    second: Pixel Art Industrial Asset Pack_270
+  - first:
+      213: 3627266196119413081
+    second: Pixel Art Industrial Asset Pack_271
+  - first:
+      213: 411670676441356075
+    second: Pixel Art Industrial Asset Pack_272
+  - first:
+      213: -212254627300298192
+    second: Pixel Art Industrial Asset Pack_273
+  - first:
+      213: -523648340467919294
+    second: Pixel Art Industrial Asset Pack_274
+  - first:
+      213: -7919714536445458602
+    second: Pixel Art Industrial Asset Pack_275
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 665
+        width: 49
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc9e6707655369e0800000000000000
+      internalID: -1629364739183305478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 528
+        width: 217
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6147a7fd0bf3810e0800000000000000
+      internalID: -2299017580876499946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_2
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 713
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7684165a5635bff50800000000000000
+      internalID: 6916213348788947047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_3
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 707
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84f22ebc24587230800000000000000
+      internalID: 3636749250246931599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 673
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4150e71ac214ccc90800000000000000
+      internalID: -7148266848600062700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 697
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafe13e5fff02b3b0800000000000000
+      internalID: -5498314605594546257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_6
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 689
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a2ff7337ec5d790800000000000000
+      internalID: -7505866209687033276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_7
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 638
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45cdeb81aaa1aa80800000000000000
+      internalID: -8457291014411008692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_8
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 678
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf6b9755496479c0800000000000000
+      internalID: -3930400828244136008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_9
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 703
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b1857a34da50700800000000000000
+      internalID: 506001039231032205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_10
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 488
+        width: 189
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647d4052936a2d960800000000000000
+      internalID: 7625339883456091974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_11
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 687
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb48247e5d778150800000000000000
+      internalID: 5874802083557297131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_12
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 677
+        width: 99
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fc26181a51ceee0800000000000000
+      internalID: -1230584814774333634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_13
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 689
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af19a63a6cb048200800000000000000
+      internalID: 181282832774763002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_14
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 598
+        width: 63
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9027ae188e4770bf0800000000000000
+      internalID: -358189103391804919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_15
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 25
+        width: 426
+        height: 699
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225ce42106efda770800000000000000
+      internalID: 8623828550061835554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_16
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 0
+        width: 475
+        height: 720
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e034c4967bacb1890800000000000000
+      internalID: -7486167066478886130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_17
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 717
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51329729a9d95d60800000000000000
+      internalID: 7879568343597986142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_18
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 709
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52d46b9b79e211f0800000000000000
+      internalID: -1075540643890802084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_19
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 709
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be94ae0fc784b8200800000000000000
+      internalID: 183319911293667819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_20
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 710
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7f1c0afdd1b19a0800000000000000
+      internalID: -6261378010616563780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_21
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 709
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6d566dea3ff4af0800000000000000
+      internalID: -409841108820568374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_22
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 711
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb5abd57ec87ca60800000000000000
+      internalID: 7694273413723610053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_23
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 711
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3d681bff0e15410800000000000000
+      internalID: 1464198742671807409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_24
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 712
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3102944dba1937ba0800000000000000
+      internalID: -6092365703715151853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_25
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 691
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0c81197c84c3b40800000000000000
+      internalID: 5421288073417244839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_26
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 709
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d058ace85358ab0800000000000000
+      internalID: -5006536523353092773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_27
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 688
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd55277052c995270800000000000000
+      internalID: 8239788676103689693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_28
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 600
+        width: 79
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed1d0a422cdfcc80800000000000000
+      internalID: -8300173548391162396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_29
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 709
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c80e04ff21c24b90800000000000000
+      internalID: -7259027237665634109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_30
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 681
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c4bd3c78f440a00800000000000000
+      internalID: 721789284811230274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_31
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 709
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029dc90dcf68c9900800000000000000
+      internalID: 692576863098034464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_32
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 697
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaae36c10bfcaa0a0800000000000000
+      internalID: -6869449926302766418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 661
+        width: 5
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6684289dd2fa8e3e0800000000000000
+      internalID: -2024175421045454746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_34
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 632
+        width: 56
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149494d723ae942d0800000000000000
+      internalID: -3293844149873587903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_35
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 580
+        width: 103
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe471a3306845d590800000000000000
+      internalID: -7650128813998639889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_36
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 678
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947740adc82943980800000000000000
+      internalID: -8560055858073667767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_37
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 676
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b00c19ac1398410800000000000000
+      internalID: 1479768698666355516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_38
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 609
+        width: 86
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a35e58afae650260800000000000000
+      internalID: 7063173291323577249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_39
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 616
+        width: 68
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02764ef46989ebd00800000000000000
+      internalID: 990396739420972832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_40
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 682
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558ee6844426ed900800000000000000
+      internalID: 711113836583643221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_41
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 691
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06e7e34c4c1b60a0800000000000000
+      internalID: -6887380091250678261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_42
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 687
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e508288942fb10000800000000000000
+      internalID: 491638875127902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_43
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 659
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093c053d12c6eea40800000000000000
+      internalID: 5399371895798809488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_44
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 657
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae33a4651edf4d3e0800000000000000
+      internalID: -2029718387780078614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_45
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 632
+        width: 73
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8de4959ca6d6da0800000000000000
+      internalID: -5949982119667246879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_46
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 665
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0058b18672d44b470800000000000000
+      internalID: 8409431235853255936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_47
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 653
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb21c33f8257c6e0800000000000000
+      internalID: -1817393149618607181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_48
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 689
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5125eef7426013f0800000000000000
+      internalID: -932137061507063457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_49
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 695
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02f585ab4df85e70800000000000000
+      internalID: 9104305148070851082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_50
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 683
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c65b44596dff850800000000000000
+      internalID: 6413080330990087189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 643
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d146512d93112590800000000000000
+      internalID: -7700852322236743210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_52
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 604
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2676b6b27d2ed460800000000000000
+      internalID: 7268296819337492010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_53
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 642
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48d749f4dc7e99f0800000000000000
+      internalID: -459792857788065716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_54
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 642
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a787b2fd0c60e40800000000000000
+      internalID: 5622393249558198839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_55
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 661
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdf0988279af2010800000000000000
+      internalID: 1166337137894817223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_56
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 640
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de295148ca88c080800000000000000
+      internalID: -9166924448818188585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_57
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 602
+        width: 35
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66b0b35dc3933c60800000000000000
+      internalID: 7796737889990129260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_58
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 620
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcd57c2e298cf0f0800000000000000
+      internalID: -1081838979068338959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_59
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 658
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9b0c7c42b7897c0800000000000000
+      internalID: -4064363265801537041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_60
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 634
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ee0b186e1002320800000000000000
+      internalID: 2531025080112180831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_61
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0340c713ad36d5f60800000000000000
+      internalID: 8024679899828323376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_62
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 659
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c859adda08b496df0800000000000000
+      internalID: -186534893514484340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_63
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 584
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd2fdeaaaf3d2030800000000000000
+      internalID: 3471500890083372496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_64
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 628
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcc85ac491176ac0800000000000000
+      internalID: -3862098824699261770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_65
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 677
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba3a83cc43f08f60800000000000000
+      internalID: 8034689246252645052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_66
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 649
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a920c81f6cb042fc0800000000000000
+      internalID: -3520676059612970342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_67
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 634
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9f7881ca7356200800000000000000
+      internalID: 172605373009099207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_68
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 592
+        width: 38
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dca1289de711a40800000000000000
+      internalID: 5337186506066545986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_69
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 638
+        width: 16
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81793222d5d3a1900800000000000000
+      internalID: 655904165949839128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_70
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 671
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff98e9890e6440100800000000000000
+      internalID: 73261424391916031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_71
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 659
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44af00cffea64eeb0800000000000000
+      internalID: -4691507332855563708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_72
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 659
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8a6555b7a0d55d0800000000000000
+      internalID: -3072287845967812403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_73
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 642
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65424b7adf0167e60800000000000000
+      internalID: 7959568073050301526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_74
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 632
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3853a2f2cd674b70800000000000000
+      internalID: 8883189474073466941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_75
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 628
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284cf4d24f8e3b170800000000000000
+      internalID: 8193148282546930818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_76
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 642
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f292acb9163cc70800000000000000
+      internalID: 8990136602901163885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_77
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 477
+        width: 172
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a65f6a83e73503e0800000000000000
+      internalID: -2088201401796700505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_78
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 674
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f5fc58d8772f6a0800000000000000
+      internalID: -6416935069330481361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_79
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 582
+        width: 41
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0575ca80c702099b0800000000000000
+      internalID: -5075521062953003184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_80
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 675
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de268995c07fb810800000000000000
+      internalID: 1783267971448581844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_81
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 600
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7559af5c82b7620800000000000000
+      internalID: 2772854826354431917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_82
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 630
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66287b098f5dfbd90800000000000000
+      internalID: -7079704825646579098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_83
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 585
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6013f2e06388cb60800000000000000
+      internalID: 7766602009548099695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_84
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 667
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7e57134d718db40800000000000000
+      internalID: 5465144347944413176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_85
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 642
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ab6d0878d2c2430800000000000000
+      internalID: 3759429848952912431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_86
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 610
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d36771b0bf8afa0800000000000000
+      internalID: -5789101295927935691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_87
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 659
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf978f6a0c53e820800000000000000
+      internalID: 2946299781121023948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_88
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 594
+        width: 6
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8c5822520e75c20800000000000000
+      internalID: 3195268910740261112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_89
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 615
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9c68ea9b17bcd30800000000000000
+      internalID: 4452777698896824817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_90
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 612
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b88753fe2233260800000000000000
+      internalID: 7076037850318801776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_91
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 582
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72213a2d3ea65ed90800000000000000
+      internalID: -7069126513364102617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_92
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 562
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e16edd3c4ea2c6b0800000000000000
+      internalID: -5277464170846068252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_93
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 608
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8465b4d5acabb7b20800000000000000
+      internalID: 3133303344077690440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_94
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 606
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cb6d115e768e710800000000000000
+      internalID: 1722741091013672081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_95
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 614
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47065e86beb24770800000000000000
+      internalID: 8593640730257655628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_96
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 562
+        width: 53
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393b0b09b12f28b20800000000000000
+      internalID: 3135334490808824723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_97
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 594
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c9af7b090f46020800000000000000
+      internalID: 2334255011237371027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_98
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 610
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c069f57044f8a3d10800000000000000
+      internalID: 2106153298093381132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_99
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 610
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64828bb4920da8f10800000000000000
+      internalID: 2272857837744433222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_100
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 618
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd092a6d71a21c190800000000000000
+      internalID: -7944021985831251748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_101
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 600
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e263e7baea39500e0800000000000000
+      internalID: -2304273255919372754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_102
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 618
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0907e5023afd55b50800000000000000
+      internalID: 6581412322187571344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_103
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 584
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53241a9dd4abc9790800000000000000
+      internalID: -7521932434089098699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_104
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 590
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d1dec64b7cb0590800000000000000
+      internalID: -7706846759578952432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_105
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 598
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782afaabf2579db50800000000000000
+      internalID: 6618449975253639815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_106
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 596
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e867c47d100ac130800000000000000
+      internalID: 3587680179667298530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_107
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 578
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7a5c58777d94c60800000000000000
+      internalID: 7803004737741498337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_108
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 600
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3661dcd7c9a5e1490800000000000000
+      internalID: -7773676278622906781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_109
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 590
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebf842a6ca7e0920800000000000000
+      internalID: 2958436998773799915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_110
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 600
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d9f214ba4aaf430800000000000000
+      internalID: 3817544689589919063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_111
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 506
+        width: 53
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687efc85de943a140800000000000000
+      internalID: 4729705317415249798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_112
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 584
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67a239e0b540a670800000000000000
+      internalID: 8547908718878173035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_113
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 588
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46c397acf6a66380800000000000000
+      internalID: -8978305203043056050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_114
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 598
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fcdd025ad1a06a0800000000000000
+      internalID: -6482336118588190874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_115
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 594
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89297c94cbd62b690800000000000000
+      internalID: -7587881766706769256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_116
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 506
+        width: 35
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0619ee9e21d0bfba0800000000000000
+      internalID: -6054230899184201376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_117
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 590
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18927194b258f690800000000000000
+      internalID: -7568208238308321254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_118
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 530
+        width: 41
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501ce7044f1bdb8b0800000000000000
+      internalID: -5134752337520312059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_119
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 576
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465a59e14bdb25f80800000000000000
+      internalID: -8119218596890696348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_120
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 592
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc256d2fd0b8ff210800000000000000
+      internalID: 1368965703768888015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_121
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 563
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c51c7aecaa4a940800000000000000
+      internalID: 5306554065503738891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_122
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 592
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b9e8c103d516b30800000000000000
+      internalID: 4278803582197603105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_123
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 591
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b70ada2123f76a0800000000000000
+      internalID: -6449381085567485033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_124
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 586
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47494b6d3087e7550800000000000000
+      internalID: 6160493298171810932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_125
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 567
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dbe843d7580ffd0800000000000000
+      internalID: -2310199836041888355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_126
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 578
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5e8678f0352c770800000000000000
+      internalID: 8629551162156705186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_127
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 588
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3716d704e9d66780800000000000000
+      internalID: -8690018857557551298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_128
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 544
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32da52dbbb36af7c0800000000000000
+      internalID: -4036804458000831197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_129
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 593
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedc42a6f3b214690800000000000000
+      internalID: -7619761543170437649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_130
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 23
+        width: 502
+        height: 566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b7d49ffb56b8270800000000000000
+      internalID: 8253802617282329362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_131
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 568
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abf4b1af27dca1e0800000000000000
+      internalID: -2185135119605105759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_132
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 576
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dda15aeccb574e0800000000000000
+      internalID: -1984472465067549289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_133
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 579
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b88897766d9b8a0800000000000000
+      internalID: -6288759664737219747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_134
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 581
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9e27017a2014fc0800000000000000
+      internalID: -3512523317813515850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_135
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 580
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda62eb1f668ca830800000000000000
+      internalID: 4083786773885512415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_136
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 574
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f180537d74f81b0800000000000000
+      internalID: -5652220017693417635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_137
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 550
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b508af71b532e0ee0800000000000000
+      internalID: -1293057168857464741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_138
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 538
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e6a790c1d075360800000000000000
+      internalID: 7158204546797956649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_139
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 532
+        width: 63
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7d19d7c8ca60f50800000000000000
+      internalID: 6847350002865526748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_140
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 536
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dece97c9af4cab0800000000000000
+      internalID: -4988586937252254456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_141
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 564
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7e7c5949040e050800000000000000
+      internalID: 5827728924729665496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_142
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 554
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e383b98e5a7ca0350800000000000000
+      internalID: 5983814570301143102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_143
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 555
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d17855aaaea2590800000000000000
+      internalID: -7698082595736183523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_144
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 554
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cadc74695829440800000000000000
+      internalID: 4941158621675105367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_145
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 546
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38a39a12d0b68f70800000000000000
+      internalID: 9189226506131580991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_146
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 530
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96be59e70058d4ba0800000000000000
+      internalID: -6103075682846905495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_147
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 477
+        width: 55
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9536b8fa713be0be0800000000000000
+      internalID: -1509071910811770023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_148
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 545
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c513168acbcfa8cf0800000000000000
+      internalID: -249108942156648100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_149
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 564
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbef16b6e6bc9d1d0800000000000000
+      internalID: -3325403174727975233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_150
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 560
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401d70348eaa295b0800000000000000
+      internalID: -5363036291711119100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_151
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 538
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87d7dd76540731c0800000000000000
+      internalID: -4524142531145377907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_152
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 560
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b7467b16b785fc0800000000000000
+      internalID: -3505916650289071291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_153
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 556
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd9b98c04d905160800000000000000
+      internalID: 7012277521384971712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_154
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 536
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02f58571cc6b7620800000000000000
+      internalID: 2772929573732872717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_155
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 556
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d78e5b29216e870800000000000000
+      internalID: 8711670950521240909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_156
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 524
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8177c1fafdbc376b0800000000000000
+      internalID: -5299668174908917992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_157
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 529
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaedace6957a6b6f0800000000000000
+      internalID: -669163492065222994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_158
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 502
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b28f2f1fff092bd0800000000000000
+      internalID: -2654572916943912268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_159
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 524
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cccab03e1e67370800000000000000
+      internalID: 8320085726883269670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_160
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 530
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b4ba5abd11ac250800000000000000
+      internalID: 5965600291480619865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_161
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 529
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68741ddf176d15b70800000000000000
+      internalID: 8886119324856698758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_162
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 529
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e718cc9d5a4cbd1f0800000000000000
+      internalID: -1019004674066579074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_163
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 538
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3562026364b8538c0800000000000000
+      internalID: -4020153958686251437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_164
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 512
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41213bfadd8ef2750800000000000000
+      internalID: 6282496044038296084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_165
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 482
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81115c6fd91e07470800000000000000
+      internalID: 8390454174357459224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_166
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 480
+        width: 32
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13778250a2d136350800000000000000
+      internalID: 6008678394154743601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_167
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 514
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2b37f8ba6cb8e40800000000000000
+      internalID: 5659835796869591777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_168
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 490
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10faabf346504e50800000000000000
+      internalID: 6791523088059789342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_169
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 482
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dc031da3f79bf90800000000000000
+      internalID: -6937373860393071255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_170
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 488
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648d3081d42643260800000000000000
+      internalID: 7076388997760800838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_171
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 516
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad1ad4fbdb265fb0800000000000000
+      internalID: -4659488540762432090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_172
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 488
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4c694e162ff1490800000000000000
+      internalID: -7773227929557351253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_173
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 480
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e889abb3e74b44560800000000000000
+      internalID: 7297155750508009614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_174
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 494
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75036f0dd36d22b20800000000000000
+      internalID: 3108282253826207831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_175
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 490
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a914b1f27badeac0800000000000000
+      internalID: -3824211998397949535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_176
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 494
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafe640dac6305f00800000000000000
+      internalID: 1103442153411375023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_177
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 482
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4a4b2c731c351d0800000000000000
+      internalID: -3363132051481647928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_178
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 500
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4092b25478af1e570800000000000000
+      internalID: 8494345831085451524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_179
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 498
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd24b9e8716d96f00800000000000000
+      internalID: 1110654179788669661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_180
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 480
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1deaf4a9e1db41a30800000000000000
+      internalID: 4185177892869615313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_181
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 481
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c9cd87469fb1d0800000000000000
+      internalID: -3332779965165222280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_182
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 441
+        width: 13
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7224fab66217165a0800000000000000
+      internalID: -6529813574881164761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_183
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 482
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3e375ecc247eea0800000000000000
+      internalID: -5843628543699590195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_184
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 465
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd6657e5321c6c10800000000000000
+      internalID: 2048031953270500817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_185
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 0
+        width: 769
+        height: 481
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a44dda52f218c3b0800000000000000
+      internalID: -5492118913462483807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_186
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 465
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6c148d9099d4020800000000000000
+      internalID: 2327684849982359276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_187
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 433
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66210df14f6d59e50800000000000000
+      internalID: 6815589955089207910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_188
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 453
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4170a66bd99e17a0800000000000000
+      internalID: -6404512452475588277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_189
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 441
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4e80d314d6fa340800000000000000
+      internalID: 4877237048429831334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_190
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 435
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6ef07d234378020800000000000000
+      internalID: 2343899524030785188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_191
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 431
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91af94302be3ce700800000000000000
+      internalID: 570900187049490969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_192
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 415
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5a16f65f56cf130800000000000000
+      internalID: 3601865906799617440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_193
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 391
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f701c88b0506e8110800000000000000
+      internalID: 1265054445147525247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_194
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 415
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90a257be9d28cfb0800000000000000
+      internalID: -4627398457419456354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_195
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 389
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078076be3ccb727c0800000000000000
+      internalID: -4096097786416134032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_196
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 385
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc2578b52c565640800000000000000
+      internalID: 5068339747730304201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_197
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 391
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f0eb05dae3838a0800000000000000
+      internalID: -6325236762536964307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_198
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 382
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01297afb1546da9e0800000000000000
+      internalID: -1608519189630840304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_199
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 323
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c9cf1234ab0c6f0800000000000000
+      internalID: -666327947355055046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_200
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 246
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba4be50b34f2def0800000000000000
+      internalID: -84736908627064129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_201
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 192
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db045dde809ff2160800000000000000
+      internalID: 7003089762329641149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_202
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 192
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4b7643f4d5dcbf0800000000000000
+      internalID: -302483005200943921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_203
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 144
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94f915eb2cbfe560800000000000000
+      internalID: 7345296413977867421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_204
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 150
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad75a1cae701e8c0800000000000000
+      internalID: -3971884691511476826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_205
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 116
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2999e2da073d07850800000000000000
+      internalID: 6372825953624562066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_206
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 136
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d141b6d26d6340070800000000000000
+      internalID: 8071636725667664925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_207
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 118
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9680efb395fb0490800000000000000
+      internalID: -7778853916424239460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_208
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 295
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec2253b932ccf1d0800000000000000
+      internalID: -3315561672574096158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_209
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 0
+        width: 413
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070aaa149b0fbfb30800000000000000
+      internalID: 4322312945853440112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_210
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 79
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17863beafc9dd110800000000000000
+      internalID: 1287357669999806237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_211
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 112
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eeb3968703acc2c0800000000000000
+      internalID: -4409970682384630048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_212
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 91
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d81f7e3754b5b870800000000000000
+      internalID: 8698056542139652305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_213
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 97
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b30477896eb03350800000000000000
+      internalID: 5994500464483500978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_214
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 112
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a9a9e525f2e3160800000000000000
+      internalID: 7007090101056084638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_215
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 79
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eccc3f49ce0a1390800000000000000
+      internalID: -7846943142959067927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_216
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 93
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7652a3f77cc14970800000000000000
+      internalID: 8737489567636149885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_217
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a877d415e96e57d0800000000000000
+      internalID: -2927786275126151002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_218
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 115
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bba913b7f05421d0800000000000000
+      internalID: -3376484795829081161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_219
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 97
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f552083aabcb800800000000000000
+      internalID: 629583259317395274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_220
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 0
+        width: 412
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3e10140c3274c70800000000000000
+      internalID: 8955165692680856496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_221
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 111
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f247cfc0ada2c10800000000000000
+      internalID: 2029674331393765248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_222
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 29
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ef7080db6823c40800000000000000
+      internalID: 5490599042159738509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_223
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 79
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d6f01f85c8eec00800000000000000
+      internalID: 931836486541602153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_224
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 93
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ab705b20abd09e0800000000000000
+      internalID: -1653460967385220498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_225
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 86
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7d1b4edca5164e0800000000000000
+      internalID: -1990209719969392700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_226
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 7
+        width: 45
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb052f9cf32ec4a80800000000000000
+      internalID: -8481155234646568772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_227
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 85
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57609f5da8e8d3120800000000000000
+      internalID: 2395227303777470069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_228
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 96
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29534db22aa570a90800000000000000
+      internalID: -7347804614465145454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_229
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 91
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e9aa5bd6a6a7db0800000000000000
+      internalID: -4793401833950634454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_230
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 73
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09990a197bec633f0800000000000000
+      internalID: -921321785933129328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_231
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 79
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ccc6f26befd7de0800000000000000
+      internalID: -1333629856198636533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_232
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 84
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16e65c4705289e30800000000000000
+      internalID: 4510395740087313951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_233
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 83
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481a73806860d1280800000000000000
+      internalID: -9071086901721063036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_234
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf947e52b734bd4c0800000000000000
+      internalID: -4261738426180089348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_235
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 45
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be54b4ae66d4acf0800000000000000
+      internalID: -241832709273133392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_236
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 71
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72fd56dc19b6c620800000000000000
+      internalID: 2794124152336675453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_237
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 69
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039fe08eab0d8fbc0800000000000000
+      internalID: -3749017188610148048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_238
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 79
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e74e8da92cbcc880800000000000000
+      internalID: -8589283502110914586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_239
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 65
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65673cfca70140990800000000000000
+      internalID: -7420788166341986730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_240
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 77
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c3e0a6a661e0ca0800000000000000
+      internalID: -6048872603210335079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_241
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 42
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384597e6ea4e9dbc0800000000000000
+      internalID: -3757720976235080573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_242
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 83
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b10c973c66498f20800000000000000
+      internalID: 3425346422195356081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_243
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 71
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773d6f2cac4cc7cd0800000000000000
+      internalID: -2558954113119890569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_244
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 67
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54068acb12ad32d60800000000000000
+      internalID: 7864369212752945221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_245
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 62
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38446a21c549438b0800000000000000
+      internalID: -5173346948771068797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_246
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 65
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbbe7b713b3adf50800000000000000
+      internalID: 6906898062237416373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_247
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 69
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc0c05c5c6e9cb00800000000000000
+      internalID: 849463741824896255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_248
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 57
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b9f3bacae8f7170800000000000000
+      internalID: 8178412320586701573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_249
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffa757527a44cf50800000000000000
+      internalID: 6900722383990534135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_250
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 55
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733fb16166c13eeb0800000000000000
+      internalID: -4691875162006752457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_251
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 61
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ed889e86fc7ff60800000000000000
+      internalID: 8068145306959142448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_252
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 41
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6f211642ac97c10800000000000000
+      internalID: 2051893362840237821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_253
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 33
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ce94f99510cdac0800000000000000
+      internalID: -3829184098735625109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_254
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 46
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6941b1df516aa7be0800000000000000
+      internalID: -1478686914266852202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_255
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 31
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92a1ff3550aec550800000000000000
+      internalID: 6183055626431734431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_256
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 9
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee48ba54992c5c5f0800000000000000
+      internalID: -736969000450554642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_257
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 23
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547ecd2d5f2a65dc0800000000000000
+      internalID: -3650551271248828603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_258
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 221
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5f29766859d4ed0800000000000000
+      internalID: -2428120219586988621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_259
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 47
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635043e4f83a3a4c0800000000000000
+      internalID: -4277395385184156362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_260
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 45
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df7e044234d178b0800000000000000
+      internalID: -5156106786007253033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_261
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 6
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2713e250d96dde50800000000000000
+      internalID: 6835736152883009327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_262
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 0
+        width: 118
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd49e4f8001119d0800000000000000
+      internalID: -2805443462220395087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_263
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 17
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e1bad79393e3da0800000000000000
+      internalID: -5963265937507672494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_264
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 30
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf6d821cc60348e0800000000000000
+      internalID: -1710515959916302412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_265
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 33
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98faca06a48281e0800000000000000
+      internalID: -2197047819522869094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_266
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 11
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878f590c931ee9d30800000000000000
+      internalID: 4440233920794327160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_267
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 21
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a252e720dd2714c0800000000000000
+      internalID: -4316931345765739866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_268
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 14
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91963ce3c8dcb3d0800000000000000
+      internalID: -3189436100091932261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_269
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 15
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919a0eca7c4906bf0800000000000000
+      internalID: -333102787105609447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_270
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f27efff07ba05ee0800000000000000
+      internalID: -1274330192726297867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_271
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951ea752363a65230800000000000000
+      internalID: 3627266196119413081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_272
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b275bb19c4c86b500800000000000000
+      internalID: 411670676441356075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_273
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 9
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03235d18a8bed0df0800000000000000
+      internalID: -212254627300298192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_274
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 0
+        width: 78
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246df27db90abb8f0800000000000000
+      internalID: -523648340467919294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Industrial Asset Pack_275
+      rect:
+        serializedVersion: 2
+        x: 2162
+        y: 0
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657cbace695871290800000000000000
+      internalID: -7919714536445458602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Industrial Asset Pack_0: -1629364739183305478
+      Pixel Art Industrial Asset Pack_1: -2299017580876499946
+      Pixel Art Industrial Asset Pack_10: 7625339883456091974
+      Pixel Art Industrial Asset Pack_100: -7944021985831251748
+      Pixel Art Industrial Asset Pack_101: -2304273255919372754
+      Pixel Art Industrial Asset Pack_102: 6581412322187571344
+      Pixel Art Industrial Asset Pack_103: -7521932434089098699
+      Pixel Art Industrial Asset Pack_104: -7706846759578952432
+      Pixel Art Industrial Asset Pack_105: 6618449975253639815
+      Pixel Art Industrial Asset Pack_106: 3587680179667298530
+      Pixel Art Industrial Asset Pack_107: 7803004737741498337
+      Pixel Art Industrial Asset Pack_108: -7773676278622906781
+      Pixel Art Industrial Asset Pack_109: 2958436998773799915
+      Pixel Art Industrial Asset Pack_11: 5874802083557297131
+      Pixel Art Industrial Asset Pack_110: 3817544689589919063
+      Pixel Art Industrial Asset Pack_111: 4729705317415249798
+      Pixel Art Industrial Asset Pack_112: 8547908718878173035
+      Pixel Art Industrial Asset Pack_113: -8978305203043056050
+      Pixel Art Industrial Asset Pack_114: -6482336118588190874
+      Pixel Art Industrial Asset Pack_115: -7587881766706769256
+      Pixel Art Industrial Asset Pack_116: -6054230899184201376
+      Pixel Art Industrial Asset Pack_117: -7568208238308321254
+      Pixel Art Industrial Asset Pack_118: -5134752337520312059
+      Pixel Art Industrial Asset Pack_119: -8119218596890696348
+      Pixel Art Industrial Asset Pack_12: -1230584814774333634
+      Pixel Art Industrial Asset Pack_120: 1368965703768888015
+      Pixel Art Industrial Asset Pack_121: 5306554065503738891
+      Pixel Art Industrial Asset Pack_122: 4278803582197603105
+      Pixel Art Industrial Asset Pack_123: -6449381085567485033
+      Pixel Art Industrial Asset Pack_124: 6160493298171810932
+      Pixel Art Industrial Asset Pack_125: -2310199836041888355
+      Pixel Art Industrial Asset Pack_126: 8629551162156705186
+      Pixel Art Industrial Asset Pack_127: -8690018857557551298
+      Pixel Art Industrial Asset Pack_128: -4036804458000831197
+      Pixel Art Industrial Asset Pack_129: -7619761543170437649
+      Pixel Art Industrial Asset Pack_13: 181282832774763002
+      Pixel Art Industrial Asset Pack_130: 8253802617282329362
+      Pixel Art Industrial Asset Pack_131: -2185135119605105759
+      Pixel Art Industrial Asset Pack_132: -1984472465067549289
+      Pixel Art Industrial Asset Pack_133: -6288759664737219747
+      Pixel Art Industrial Asset Pack_134: -3512523317813515850
+      Pixel Art Industrial Asset Pack_135: 4083786773885512415
+      Pixel Art Industrial Asset Pack_136: -5652220017693417635
+      Pixel Art Industrial Asset Pack_137: -1293057168857464741
+      Pixel Art Industrial Asset Pack_138: 7158204546797956649
+      Pixel Art Industrial Asset Pack_139: 6847350002865526748
+      Pixel Art Industrial Asset Pack_14: -358189103391804919
+      Pixel Art Industrial Asset Pack_140: -4988586937252254456
+      Pixel Art Industrial Asset Pack_141: 5827728924729665496
+      Pixel Art Industrial Asset Pack_142: 5983814570301143102
+      Pixel Art Industrial Asset Pack_143: -7698082595736183523
+      Pixel Art Industrial Asset Pack_144: 4941158621675105367
+      Pixel Art Industrial Asset Pack_145: 9189226506131580991
+      Pixel Art Industrial Asset Pack_146: -6103075682846905495
+      Pixel Art Industrial Asset Pack_147: -1509071910811770023
+      Pixel Art Industrial Asset Pack_148: -249108942156648100
+      Pixel Art Industrial Asset Pack_149: -3325403174727975233
+      Pixel Art Industrial Asset Pack_15: 8623828550061835554
+      Pixel Art Industrial Asset Pack_150: -5363036291711119100
+      Pixel Art Industrial Asset Pack_151: -4524142531145377907
+      Pixel Art Industrial Asset Pack_152: -3505916650289071291
+      Pixel Art Industrial Asset Pack_153: 7012277521384971712
+      Pixel Art Industrial Asset Pack_154: 2772929573732872717
+      Pixel Art Industrial Asset Pack_155: 8711670950521240909
+      Pixel Art Industrial Asset Pack_156: -5299668174908917992
+      Pixel Art Industrial Asset Pack_157: -669163492065222994
+      Pixel Art Industrial Asset Pack_158: -2654572916943912268
+      Pixel Art Industrial Asset Pack_159: 8320085726883269670
+      Pixel Art Industrial Asset Pack_16: -7486167066478886130
+      Pixel Art Industrial Asset Pack_160: 5965600291480619865
+      Pixel Art Industrial Asset Pack_161: 8886119324856698758
+      Pixel Art Industrial Asset Pack_162: -1019004674066579074
+      Pixel Art Industrial Asset Pack_163: -4020153958686251437
+      Pixel Art Industrial Asset Pack_164: 6282496044038296084
+      Pixel Art Industrial Asset Pack_165: 8390454174357459224
+      Pixel Art Industrial Asset Pack_166: 6008678394154743601
+      Pixel Art Industrial Asset Pack_167: 5659835796869591777
+      Pixel Art Industrial Asset Pack_168: 6791523088059789342
+      Pixel Art Industrial Asset Pack_169: -6937373860393071255
+      Pixel Art Industrial Asset Pack_17: 7879568343597986142
+      Pixel Art Industrial Asset Pack_170: 7076388997760800838
+      Pixel Art Industrial Asset Pack_171: -4659488540762432090
+      Pixel Art Industrial Asset Pack_172: -7773227929557351253
+      Pixel Art Industrial Asset Pack_173: 7297155750508009614
+      Pixel Art Industrial Asset Pack_174: 3108282253826207831
+      Pixel Art Industrial Asset Pack_175: -3824211998397949535
+      Pixel Art Industrial Asset Pack_176: 1103442153411375023
+      Pixel Art Industrial Asset Pack_177: -3363132051481647928
+      Pixel Art Industrial Asset Pack_178: 8494345831085451524
+      Pixel Art Industrial Asset Pack_179: 1110654179788669661
+      Pixel Art Industrial Asset Pack_18: -1075540643890802084
+      Pixel Art Industrial Asset Pack_180: 4185177892869615313
+      Pixel Art Industrial Asset Pack_181: -3332779965165222280
+      Pixel Art Industrial Asset Pack_182: -6529813574881164761
+      Pixel Art Industrial Asset Pack_183: -5843628543699590195
+      Pixel Art Industrial Asset Pack_184: 2048031953270500817
+      Pixel Art Industrial Asset Pack_185: -5492118913462483807
+      Pixel Art Industrial Asset Pack_186: 2327684849982359276
+      Pixel Art Industrial Asset Pack_187: 6815589955089207910
+      Pixel Art Industrial Asset Pack_188: -6404512452475588277
+      Pixel Art Industrial Asset Pack_189: 4877237048429831334
+      Pixel Art Industrial Asset Pack_19: 183319911293667819
+      Pixel Art Industrial Asset Pack_190: 2343899524030785188
+      Pixel Art Industrial Asset Pack_191: 570900187049490969
+      Pixel Art Industrial Asset Pack_192: 3601865906799617440
+      Pixel Art Industrial Asset Pack_193: 1265054445147525247
+      Pixel Art Industrial Asset Pack_194: -4627398457419456354
+      Pixel Art Industrial Asset Pack_195: -4096097786416134032
+      Pixel Art Industrial Asset Pack_196: 5068339747730304201
+      Pixel Art Industrial Asset Pack_197: -6325236762536964307
+      Pixel Art Industrial Asset Pack_198: -1608519189630840304
+      Pixel Art Industrial Asset Pack_199: -666327947355055046
+      Pixel Art Industrial Asset Pack_2: 6916213348788947047
+      Pixel Art Industrial Asset Pack_20: -6261378010616563780
+      Pixel Art Industrial Asset Pack_200: -84736908627064129
+      Pixel Art Industrial Asset Pack_201: 7003089762329641149
+      Pixel Art Industrial Asset Pack_202: -302483005200943921
+      Pixel Art Industrial Asset Pack_203: 7345296413977867421
+      Pixel Art Industrial Asset Pack_204: -3971884691511476826
+      Pixel Art Industrial Asset Pack_205: 6372825953624562066
+      Pixel Art Industrial Asset Pack_206: 8071636725667664925
+      Pixel Art Industrial Asset Pack_207: -7778853916424239460
+      Pixel Art Industrial Asset Pack_208: -3315561672574096158
+      Pixel Art Industrial Asset Pack_209: 4322312945853440112
+      Pixel Art Industrial Asset Pack_21: -409841108820568374
+      Pixel Art Industrial Asset Pack_210: 1287357669999806237
+      Pixel Art Industrial Asset Pack_211: -4409970682384630048
+      Pixel Art Industrial Asset Pack_212: 8698056542139652305
+      Pixel Art Industrial Asset Pack_213: 5994500464483500978
+      Pixel Art Industrial Asset Pack_214: 7007090101056084638
+      Pixel Art Industrial Asset Pack_215: -7846943142959067927
+      Pixel Art Industrial Asset Pack_216: 8737489567636149885
+      Pixel Art Industrial Asset Pack_217: -2927786275126151002
+      Pixel Art Industrial Asset Pack_218: -3376484795829081161
+      Pixel Art Industrial Asset Pack_219: 629583259317395274
+      Pixel Art Industrial Asset Pack_22: 7694273413723610053
+      Pixel Art Industrial Asset Pack_220: 8955165692680856496
+      Pixel Art Industrial Asset Pack_221: 2029674331393765248
+      Pixel Art Industrial Asset Pack_222: 5490599042159738509
+      Pixel Art Industrial Asset Pack_223: 931836486541602153
+      Pixel Art Industrial Asset Pack_224: -1653460967385220498
+      Pixel Art Industrial Asset Pack_225: -1990209719969392700
+      Pixel Art Industrial Asset Pack_226: -8481155234646568772
+      Pixel Art Industrial Asset Pack_227: 2395227303777470069
+      Pixel Art Industrial Asset Pack_228: -7347804614465145454
+      Pixel Art Industrial Asset Pack_229: -4793401833950634454
+      Pixel Art Industrial Asset Pack_23: 1464198742671807409
+      Pixel Art Industrial Asset Pack_230: -921321785933129328
+      Pixel Art Industrial Asset Pack_231: -1333629856198636533
+      Pixel Art Industrial Asset Pack_232: 4510395740087313951
+      Pixel Art Industrial Asset Pack_233: -9071086901721063036
+      Pixel Art Industrial Asset Pack_234: -4261738426180089348
+      Pixel Art Industrial Asset Pack_235: -241832709273133392
+      Pixel Art Industrial Asset Pack_236: 2794124152336675453
+      Pixel Art Industrial Asset Pack_237: -3749017188610148048
+      Pixel Art Industrial Asset Pack_238: -8589283502110914586
+      Pixel Art Industrial Asset Pack_239: -7420788166341986730
+      Pixel Art Industrial Asset Pack_24: -6092365703715151853
+      Pixel Art Industrial Asset Pack_240: -6048872603210335079
+      Pixel Art Industrial Asset Pack_241: -3757720976235080573
+      Pixel Art Industrial Asset Pack_242: 3425346422195356081
+      Pixel Art Industrial Asset Pack_243: -2558954113119890569
+      Pixel Art Industrial Asset Pack_244: 7864369212752945221
+      Pixel Art Industrial Asset Pack_245: -5173346948771068797
+      Pixel Art Industrial Asset Pack_246: 6906898062237416373
+      Pixel Art Industrial Asset Pack_247: 849463741824896255
+      Pixel Art Industrial Asset Pack_248: 8178412320586701573
+      Pixel Art Industrial Asset Pack_249: 6900722383990534135
+      Pixel Art Industrial Asset Pack_25: 5421288073417244839
+      Pixel Art Industrial Asset Pack_250: -4691875162006752457
+      Pixel Art Industrial Asset Pack_251: 8068145306959142448
+      Pixel Art Industrial Asset Pack_252: 2051893362840237821
+      Pixel Art Industrial Asset Pack_253: -3829184098735625109
+      Pixel Art Industrial Asset Pack_254: -1478686914266852202
+      Pixel Art Industrial Asset Pack_255: 6183055626431734431
+      Pixel Art Industrial Asset Pack_256: -736969000450554642
+      Pixel Art Industrial Asset Pack_257: -3650551271248828603
+      Pixel Art Industrial Asset Pack_258: -2428120219586988621
+      Pixel Art Industrial Asset Pack_259: -4277395385184156362
+      Pixel Art Industrial Asset Pack_26: -5006536523353092773
+      Pixel Art Industrial Asset Pack_260: -5156106786007253033
+      Pixel Art Industrial Asset Pack_261: 6835736152883009327
+      Pixel Art Industrial Asset Pack_262: -2805443462220395087
+      Pixel Art Industrial Asset Pack_263: -5963265937507672494
+      Pixel Art Industrial Asset Pack_264: -1710515959916302412
+      Pixel Art Industrial Asset Pack_265: -2197047819522869094
+      Pixel Art Industrial Asset Pack_266: 4440233920794327160
+      Pixel Art Industrial Asset Pack_267: -4316931345765739866
+      Pixel Art Industrial Asset Pack_268: -3189436100091932261
+      Pixel Art Industrial Asset Pack_269: -333102787105609447
+      Pixel Art Industrial Asset Pack_27: 8239788676103689693
+      Pixel Art Industrial Asset Pack_270: -1274330192726297867
+      Pixel Art Industrial Asset Pack_271: 3627266196119413081
+      Pixel Art Industrial Asset Pack_272: 411670676441356075
+      Pixel Art Industrial Asset Pack_273: -212254627300298192
+      Pixel Art Industrial Asset Pack_274: -523648340467919294
+      Pixel Art Industrial Asset Pack_275: -7919714536445458602
+      Pixel Art Industrial Asset Pack_28: -8300173548391162396
+      Pixel Art Industrial Asset Pack_29: -7259027237665634109
+      Pixel Art Industrial Asset Pack_3: 3636749250246931599
+      Pixel Art Industrial Asset Pack_30: 721789284811230274
+      Pixel Art Industrial Asset Pack_31: 692576863098034464
+      Pixel Art Industrial Asset Pack_32: -6869449926302766418
+      Pixel Art Industrial Asset Pack_33: -2024175421045454746
+      Pixel Art Industrial Asset Pack_34: -3293844149873587903
+      Pixel Art Industrial Asset Pack_35: -7650128813998639889
+      Pixel Art Industrial Asset Pack_36: -8560055858073667767
+      Pixel Art Industrial Asset Pack_37: 1479768698666355516
+      Pixel Art Industrial Asset Pack_38: 7063173291323577249
+      Pixel Art Industrial Asset Pack_39: 990396739420972832
+      Pixel Art Industrial Asset Pack_4: -7148266848600062700
+      Pixel Art Industrial Asset Pack_40: 711113836583643221
+      Pixel Art Industrial Asset Pack_41: -6887380091250678261
+      Pixel Art Industrial Asset Pack_42: 491638875127902
+      Pixel Art Industrial Asset Pack_43: 5399371895798809488
+      Pixel Art Industrial Asset Pack_44: -2029718387780078614
+      Pixel Art Industrial Asset Pack_45: -5949982119667246879
+      Pixel Art Industrial Asset Pack_46: 8409431235853255936
+      Pixel Art Industrial Asset Pack_47: -1817393149618607181
+      Pixel Art Industrial Asset Pack_48: -932137061507063457
+      Pixel Art Industrial Asset Pack_49: 9104305148070851082
+      Pixel Art Industrial Asset Pack_5: -5498314605594546257
+      Pixel Art Industrial Asset Pack_50: 6413080330990087189
+      Pixel Art Industrial Asset Pack_51: -7700852322236743210
+      Pixel Art Industrial Asset Pack_52: 7268296819337492010
+      Pixel Art Industrial Asset Pack_53: -459792857788065716
+      Pixel Art Industrial Asset Pack_54: 5622393249558198839
+      Pixel Art Industrial Asset Pack_55: 1166337137894817223
+      Pixel Art Industrial Asset Pack_56: -9166924448818188585
+      Pixel Art Industrial Asset Pack_57: 7796737889990129260
+      Pixel Art Industrial Asset Pack_58: -1081838979068338959
+      Pixel Art Industrial Asset Pack_59: -4064363265801537041
+      Pixel Art Industrial Asset Pack_6: -7505866209687033276
+      Pixel Art Industrial Asset Pack_60: 2531025080112180831
+      Pixel Art Industrial Asset Pack_61: 8024679899828323376
+      Pixel Art Industrial Asset Pack_62: -186534893514484340
+      Pixel Art Industrial Asset Pack_63: 3471500890083372496
+      Pixel Art Industrial Asset Pack_64: -3862098824699261770
+      Pixel Art Industrial Asset Pack_65: 8034689246252645052
+      Pixel Art Industrial Asset Pack_66: -3520676059612970342
+      Pixel Art Industrial Asset Pack_67: 172605373009099207
+      Pixel Art Industrial Asset Pack_68: 5337186506066545986
+      Pixel Art Industrial Asset Pack_69: 655904165949839128
+      Pixel Art Industrial Asset Pack_7: -8457291014411008692
+      Pixel Art Industrial Asset Pack_70: 73261424391916031
+      Pixel Art Industrial Asset Pack_71: -4691507332855563708
+      Pixel Art Industrial Asset Pack_72: -3072287845967812403
+      Pixel Art Industrial Asset Pack_73: 7959568073050301526
+      Pixel Art Industrial Asset Pack_74: 8883189474073466941
+      Pixel Art Industrial Asset Pack_75: 8193148282546930818
+      Pixel Art Industrial Asset Pack_76: 8990136602901163885
+      Pixel Art Industrial Asset Pack_77: -2088201401796700505
+      Pixel Art Industrial Asset Pack_78: -6416935069330481361
+      Pixel Art Industrial Asset Pack_79: -5075521062953003184
+      Pixel Art Industrial Asset Pack_8: -3930400828244136008
+      Pixel Art Industrial Asset Pack_80: 1783267971448581844
+      Pixel Art Industrial Asset Pack_81: 2772854826354431917
+      Pixel Art Industrial Asset Pack_82: -7079704825646579098
+      Pixel Art Industrial Asset Pack_83: 7766602009548099695
+      Pixel Art Industrial Asset Pack_84: 5465144347944413176
+      Pixel Art Industrial Asset Pack_85: 3759429848952912431
+      Pixel Art Industrial Asset Pack_86: -5789101295927935691
+      Pixel Art Industrial Asset Pack_87: 2946299781121023948
+      Pixel Art Industrial Asset Pack_88: 3195268910740261112
+      Pixel Art Industrial Asset Pack_89: 4452777698896824817
+      Pixel Art Industrial Asset Pack_9: 506001039231032205
+      Pixel Art Industrial Asset Pack_90: 7076037850318801776
+      Pixel Art Industrial Asset Pack_91: -7069126513364102617
+      Pixel Art Industrial Asset Pack_92: -5277464170846068252
+      Pixel Art Industrial Asset Pack_93: 3133303344077690440
+      Pixel Art Industrial Asset Pack_94: 1722741091013672081
+      Pixel Art Industrial Asset Pack_95: 8593640730257655628
+      Pixel Art Industrial Asset Pack_96: 3135334490808824723
+      Pixel Art Industrial Asset Pack_97: 2334255011237371027
+      Pixel Art Industrial Asset Pack_98: 2106153298093381132
+      Pixel Art Industrial Asset Pack_99: 2272857837744433222
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

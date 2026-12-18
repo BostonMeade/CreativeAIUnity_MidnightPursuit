@@ -23,6 +23,64 @@ namespace MidnightPursuit.Pursuit
         [SerializeField]
         private TextMesh promptText;
 
+        [Serializable]
+        public sealed class ArtworkEntry
+        {
+            public string displayName;
+            public Sprite sprite;
+            [Min(0.01f)] public float worldWidth = 0.5f;
+            [Min(0.01f)] public float worldHeight = 0.5f;
+        }
+
+        [Header("Thrown Object Artwork")]
+        [SerializeField] private SpriteRenderer artworkRenderer;
+        [SerializeField] private ArtworkEntry[] artwork = new ArtworkEntry[0];
+
+        private static readonly System.Random artworkRandom = new System.Random();
+        public SpriteRenderer ArtworkRenderer => artworkRenderer;
+        public ArtworkEntry[] Artwork => artwork;
+        public string SelectedArtworkName { get; private set; }
+
+        public static bool IsValidArtwork(ArtworkEntry entry)
+        {
+            return entry != null && entry.sprite != null &&
+                entry.worldWidth > 0f && entry.worldHeight > 0f &&
+                !float.IsInfinity(entry.worldWidth) &&
+                !float.IsInfinity(entry.worldHeight) &&
+                entry.sprite.bounds.size.x > 0f &&
+                entry.sprite.bounds.size.y > 0f;
+        }
+
+        private void ConfigureArtwork()
+        {
+            if (artworkRenderer == null || artwork == null ||
+                artworkRenderer.transform != objectVisual)
+                return;
+
+            int count = 0;
+            foreach (ArtworkEntry entry in artwork)
+                if (IsValidArtwork(entry)) count++;
+
+            if (count == 0) return;
+            int selected = artworkRandom.Next(count);
+            foreach (ArtworkEntry entry in artwork)
+            {
+                if (!IsValidArtwork(entry)) continue;
+                if (selected-- != 0) continue;
+
+                artworkRenderer.sprite = entry.sprite;
+                artworkRenderer.color = Color.white;
+                Vector3 size = entry.sprite.bounds.size;
+                Vector3 scale = objectVisual.localScale;
+                // Dimensions are relative to the prefab parent (unit scale expected).
+                scale.x = entry.worldWidth / size.x;
+                scale.y = entry.worldHeight / size.y;
+                objectVisual.localScale = scale;
+                SelectedArtworkName = entry.displayName;
+                return;
+            }
+        }
+
         [Header("Presentation")]
         [SerializeField]
         private Color pendingColour = Color.white;
@@ -158,6 +216,7 @@ namespace MidnightPursuit.Pursuit
 
             objectVisual.position = origin;
 
+            ConfigureArtwork();
             ConfigurePromptRendering();
 
             promptText.text =

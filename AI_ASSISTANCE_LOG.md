@@ -668,6 +668,52 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 7.1 – Environment Artwork
+
+**Status:** Complete
+
+**Total development time:** 95 minutes
+
+**Recorded bug-fixing time:** 21 minutes
+
+### AI contributions
+- Generated pixel art noir environmental assets.
+- Prepared transparent PNG sprites at specified production resolutions.
+- Established consistent pixel density and texture import settings.
+- Provided environmental artwork integration instructions.
+- Developed skyline parallax functionality.
+- Reviewed existing obstacle definition architecture.
+- Developed Inspector-driven thrown-object artwork selection.
+- Provided automated validators and manual testing checklists.
+
+### Human contributions
+- Imported and configured artwork within Unity.
+- Adjusted environmental positioning, dimensions and visual composition.
+- Corrected artwork alignment and layering issues.
+- Made independent micro-adjustments to improve the game's appearance.
+- Conducted manual visual and functional regression testing.
+- Identified when automated validation no longer provided sufficient development value.
+
+### Testing outcomes
+- Skyline: 33/33 passed following corrections.
+- Alleyway buildings: 25/25 passed.
+- Ground and pavement: implementation confirmed by developer.
+- Road and vehicles: implementation confirmed by developer.
+- Environmental obstacles: 33/33 passed.
+- Thrown objects: 33/34 passed, with the automated validation check intentionally omitted.
+
+### Outstanding technical debt
+Automated artwork validators may no longer reflect the current project configuration following human-led adjustments. Updating these validators has been deferred.
+
+Decorative environmental props have been deferred to optional polish.
+
+No outstanding functional issues were reported.
+
+### Evaluation
+The AI successfully assisted with generating artwork and implementing supporting systems. However, human intervention remained important for visual composition, positioning and practical integration within Unity.
+
+Existing Inspector-driven systems reduced unnecessary code modifications. Manual testing was prioritised where automated validation would have introduced disproportionate development overhead.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

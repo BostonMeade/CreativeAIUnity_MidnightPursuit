@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MidnightPursuit.Environment.ObstacleDefinition
   displayName: Rubbish Bin
   requiredDirection: 3
-  obstacleSprite: {fileID: 0}
-  obstacleColour: {r: 0.6, g: 0.4509804, b: 0.47843137, a: 1}
-  dimensions: {x: 0.9, y: 1.4}
+  obstacleSprite: {fileID: -616161690772122434, guid: fb5d2f9049b994d48a23ecc75619166f, type: 3}
+  obstacleColour: {r: 1, g: 1, b: 1, a: 1}
+  dimensions: {x: 1, y: 1}
   bottomHeight: 0
   promptHeight: 2.8
