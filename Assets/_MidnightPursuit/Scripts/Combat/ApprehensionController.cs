@@ -3,6 +3,7 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using MidnightPursuit.Core;
+using MidnightPursuit.Difficulty;
 
 namespace MidnightPursuit.Combat
 {
@@ -22,6 +23,9 @@ namespace MidnightPursuit.Combat
         [SerializeField]
         private ApprehensionReactionController reactions;
 
+        [SerializeField]
+        private CombatDifficultyController difficultyController;
+
         [Header("Apprehension Settings")]
         [SerializeField, Min(0.01f)]
         private float apprehensionDuration = 6f;
@@ -31,6 +35,23 @@ namespace MidnightPursuit.Combat
 
         [SerializeField, Min(0f)]
         private float decayPerSecond = 5f;
+
+
+        public CombatDifficultyController DifficultyController =>
+            difficultyController;
+
+        private CombatDifficultySnapshot encounterDifficulty;
+
+        public float EffectiveProgressPerPress =>
+            encounterDifficulty != null
+                ? encounterDifficulty.ProgressPerPress
+                : progressPerPress;
+
+        public float EffectiveDecayPerSecond =>
+            encounterDifficulty != null
+                ? encounterDifficulty.DecayPerSecond
+                : decayPerSecond;
+
 
         [SerializeField]
         private EncounterRecoveryController recoveryController;
@@ -231,6 +252,20 @@ namespace MidnightPursuit.Combat
                 return false;
             }
 
+            if (difficultyController == null ||
+                difficultyController.CurrentSnapshot == null)
+            {
+                Debug.LogError(
+                    "[Apprehension] Encounter difficulty unavailable.",
+                    this
+                );
+
+                return false;
+            }
+
+            encounterDifficulty =
+                difficultyController.CurrentSnapshot;
+
             if (!reactions.BeginStruggle())
             {
                 Debug.LogError(
@@ -244,10 +279,10 @@ namespace MidnightPursuit.Combat
             }
 
             attempt = new ApprehensionProgress(
-                apprehensionDuration,
-                progressPerPress,
-                decayPerSecond
-            );
+    apprehensionDuration,
+    EffectiveProgressPerPress,
+    EffectiveDecayPerSecond
+);
 
             LastOutcome = null;
 
@@ -454,6 +489,7 @@ namespace MidnightPursuit.Combat
             GameState previous,
             GameState next)
         {
+
             if (next == GameState.Apprehension &&
                 previous != GameState.Apprehension)
             {
@@ -461,6 +497,7 @@ namespace MidnightPursuit.Combat
 
                 attempt = null;
                 LastOutcome = null;
+                encounterDifficulty = null;
 
                 failureDisplayRemaining = 0f;
             }

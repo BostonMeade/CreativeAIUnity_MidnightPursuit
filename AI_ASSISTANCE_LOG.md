@@ -640,6 +640,34 @@ Investigate how generative AI can assist the development of a small video game w
 
 **Status:** Complete.
 
+## Milestone 6.3 – Dynamic Combat Difficulty
+
+**Human design decisions:** Approved exhaustion-based combat and apprehension difficulty, retaining existing encounter durations and independent Flow mechanics.
+
+**Human contributions:** Approval of balancing parameters, script integration, Unity scene configuration, automated validation and manual gameplay testing.
+
+**AI contributions:** Generated CombatDifficultySnapshot, CombatDifficultyRules, CombatDifficultyController and CombatDifficultyValidator. Provided integration changes for CombatQTEController and ApprehensionController, Unity setup instructions and interactive manual testing checklist.
+
+**AI technical decisions:** Immutable encounter difficulty snapshots, linear interpolation, integer rounding for required successes, input tolerance safety clamping, development overlay and snapshot statistics.
+
+**Manual testing:** 71/71 passed.
+
+**Automated validation:** 108/108 passed.
+
+**Estimated development time:** 15–25 minutes.
+
+**Actual development time:** 24 minutes.
+
+**Bug-fixing time:** Not recorded.
+
+**Human feedback:** None.
+
+**Outstanding functional issues:** None reported.
+
+**Technical debt:** Legacy validator maintenance remains deferred.
+
+**Status:** Complete.
+
 ## Future Milestone Entry Template
 
 ### Milestone X.X – Title

@@ -3,6 +3,7 @@ using System;
 using UnityEngine;
 using MidnightPursuit.Core;
 using MidnightPursuit.QTE;
+using MidnightPursuit.Difficulty;
 
 namespace MidnightPursuit.Combat
 {
@@ -52,6 +53,8 @@ namespace MidnightPursuit.Combat
         private EncounterRecoveryController recoveryController;
         public EncounterRecoveryController RecoveryController =>
     recoveryController;
+        [SerializeField]
+        private CombatDifficultyController difficultyController;
 
         private QTEDirection[] sequence;
 
@@ -152,6 +155,28 @@ namespace MidnightPursuit.Combat
         public float EarlyTolerance => earlyTolerance;
 
         public float LateTolerance => lateTolerance;
+
+
+        public CombatDifficultyController DifficultyController =>
+            difficultyController;
+
+        private CombatDifficultySnapshot encounterDifficulty;
+
+        public int EffectiveRequiredSuccesses =>
+            encounterDifficulty != null
+                ? encounterDifficulty.RequiredSuccesses
+                : requiredSuccesses;
+
+        public float EffectiveEarlyTolerance =>
+            encounterDifficulty != null
+                ? encounterDifficulty.EarlyTolerance
+                : earlyTolerance;
+
+        public float EffectiveLateTolerance =>
+            encounterDifficulty != null
+                ? encounterDifficulty.LateTolerance
+                : lateTolerance;
+
 
         public float ChallengeInterval =>
             combatDuration / Mathf.Max(1, challengeCount);
@@ -319,6 +344,20 @@ namespace MidnightPursuit.Combat
                 return false;
             }
 
+            if (difficultyController == null ||
+                difficultyController.CurrentSnapshot == null)
+            {
+                Debug.LogError(
+                    "[CombatQTE] Encounter difficulty unavailable.",
+                    this
+                );
+
+                return false;
+            }
+
+            encounterDifficulty =
+                difficultyController.CurrentSnapshot;
+
             if (!reactions.CacheCombatPose())
             {
                 Debug.LogError(
@@ -399,7 +438,7 @@ namespace MidnightPursuit.Combat
                     GetChallengeTargetTime(index);
 
                 float windowEnd =
-                    targetTime + lateTolerance;
+                    targetTime + EffectiveLateTolerance;
 
                 // Handle frame skips without extending
                 // the overall ten-second sequence.
@@ -424,8 +463,8 @@ namespace MidnightPursuit.Combat
                 // StartQTE expects a future target.
                 // If a frame has already crossed the target,
                 // create the remaining portion of the window.
-                float adjustedEarly = earlyTolerance;
-                float adjustedLate = lateTolerance;
+                float adjustedEarly = EffectiveEarlyTolerance;
+                float adjustedLate = EffectiveLateTolerance;
 
                 if (leadTime < 0f)
                 {
@@ -605,14 +644,16 @@ namespace MidnightPursuit.Combat
 
             reactions.ResetReaction();
 
+
             LastOutcome = new CombatOutcome(
                 challengeCount,
                 SuccessfulChallenges,
                 WrongInputs,
                 MissedChallenges,
-                requiredSuccesses,
+                EffectiveRequiredSuccesses,
                 combatDuration
             );
+
 
             outcomeDisplayRemaining =
                 outcomeDisplayDuration;
@@ -676,6 +717,7 @@ namespace MidnightPursuit.Combat
 
                 LastOutcome = null;
                 outcomeDisplayRemaining = 0f;
+                encounterDifficulty = null;
             }
 
             if (previous == GameState.Combat &&
@@ -791,7 +833,7 @@ namespace MidnightPursuit.Combat
             );
 
             GUILayout.Label(
-                $"Required: {requiredSuccesses}/" +
+                $"Required: {EffectiveRequiredSuccesses}/" +
                 $"{challengeCount}"
             );
 
